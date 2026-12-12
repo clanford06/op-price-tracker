@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T23:30:08+00:00",
+  "updated_at": "2026-12-12T14:48:18+00:00",
   "products": {
     "op17": {
       "history": [
@@ -1659,6 +1659,10 @@
         {
           "t": "2026-12-11T23:30:01+00:00",
           "price": 309.24
+        },
+        {
+          "t": "2026-12-12T14:48:12+00:00",
+          "price": 309.24
         }
       ],
       "name": "OP-17 The World's Strongest Warriors",
@@ -1716,7 +1720,7 @@
               "name": "Price plausibility",
               "earned": 12,
               "possible": 12,
-              "detail": "in line with the $347.06 median",
+              "detail": "in line with the $344.98 median",
               "good": true
             },
             {
@@ -1764,14 +1768,14 @@
           ]
         },
         "purchase": {
-          "score": 62,
+          "score": 61,
           "dud_chance": 0.88,
           "cost_per_pack": 12.88,
-          "baseline_cost_per_pack": 14.46,
+          "baseline_cost_per_pack": 14.37,
           "ev_per_pack": 4.83,
           "verdict": "FAIR",
           "notes": [
-            "$12.88/pack is 11% below the $14.46/pack baseline",
+            "$12.88/pack is 10% below the $14.37/pack baseline",
             "estimated $4.83/pack in singles vs $12.88 paid (37% cover) \u2014 estimate, not a measurement",
             "Opening this is negative EV: you would expect back about 37 cents of singles per dollar spent. Buy it to open for fun, not to profit.",
             "top chase $6,100.00 (Rocks.D.Xebec) \u2014 19.7x this box; 6 of 8 chases would cover it"
@@ -1786,11 +1790,118 @@
           }
         }
       },
-      "considered": 33,
-      "relevant": 16,
+      "considered": 36,
+      "relevant": 17,
       "verified": 8,
       "kept": 1,
       "rejected": [
+        {
+          "title": "One Piece Card Game OP-17 The World's Strongest Warriors Booster Box-PRESALE",
+          "url": "https://www.ebay.com/itm/138002549113?_skw=One+Piece+Card+Game+OP-17+Booster+Box&hash=item202197c979:g:Z84AAeSwJ05rHRv9",
+          "price": 102.89,
+          "shipping": 7.41,
+          "total": 110.3,
+          "seller": "popandpull",
+          "seller_score": 101,
+          "seller_pct": 99.0,
+          "top_rated": false,
+          "trust": {
+            "score": 34,
+            "vetoes": [
+              "item specifics say Language: Japanese"
+            ],
+            "verified": true,
+            "signals": [
+              {
+                "name": "Language verified",
+                "earned": 0,
+                "possible": 18,
+                "detail": "item specifics: Japanese",
+                "good": false
+              },
+              {
+                "name": "Seller volume",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "101 completed sales",
+                "good": true
+              },
+              {
+                "name": "Seller rating",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "99.0% positive",
+                "good": true
+              },
+              {
+                "name": "Returns",
+                "earned": 0,
+                "possible": 12,
+                "detail": "not accepted",
+                "good": false
+              },
+              {
+                "name": "Top Rated Seller",
+                "earned": 0,
+                "possible": 10,
+                "detail": "not Top Rated (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Price plausibility",
+                "earned": 0,
+                "possible": 12,
+                "detail": "$110.30 is 68% under the $344.98 median",
+                "good": false
+              },
+              {
+                "name": "Item specifics",
+                "earned": 4.0,
+                "possible": 8,
+                "detail": "set matches",
+                "good": true
+              },
+              {
+                "name": "eBay category",
+                "earned": 6,
+                "possible": 6,
+                "detail": "listed under trading cards",
+                "good": true
+              },
+              {
+                "name": "Stock level",
+                "earned": 3,
+                "possible": 3,
+                "detail": "10 in stock",
+                "good": true
+              },
+              {
+                "name": "eBay programmes",
+                "earned": 0,
+                "possible": 5,
+                "detail": "none (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Description",
+                "earned": 4,
+                "possible": 4,
+                "detail": "no warning phrases",
+                "good": true
+              },
+              {
+                "name": "Your trusted list",
+                "earned": 0,
+                "possible": 8,
+                "detail": "not on your trusted list (bonus only)",
+                "good": false
+              }
+            ]
+          },
+          "why": [
+            "item specifics say Language: Japanese"
+          ]
+        },
         {
           "title": "ONE PIECE Card Game OP-17 The World's Strongest Warriors Booster Box NEW",
           "url": "https://www.ebay.com/itm/407356416729?_skw=One+Piece+Card+Game+OP-17+Booster+Box&hash=item5ed855a2d9:g:oBwAAeSwvnRq9N7U",
@@ -1798,7 +1909,7 @@
           "shipping": 7.53,
           "total": 142.53,
           "seller": "obsportscardsli",
-          "seller_score": 383,
+          "seller_score": 385,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -1817,9 +1928,9 @@
               },
               {
                 "name": "Seller volume",
-                "earned": 9.0,
+                "earned": 9.1,
                 "possible": 14,
-                "detail": "383 completed sales",
+                "detail": "385 completed sales",
                 "good": true
               },
               {
@@ -1847,7 +1958,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$142.53 is 59% under the $347.06 median",
+                "detail": "$142.53 is 59% under the $344.98 median",
                 "good": false
               },
               {
@@ -1955,7 +2066,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $347.06 median",
+                "detail": "in line with the $344.98 median",
                 "good": true
               },
               {
@@ -2014,13 +2125,13 @@
           "shipping": 11.17,
           "total": 286.16,
           "seller": "tcgventures",
-          "seller_score": 36,
+          "seller_score": 35,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
             "score": 73,
             "vetoes": [
-              "seller has 36 sales, below the 100 minimum"
+              "seller has 35 sales, below the 100 minimum"
             ],
             "verified": true,
             "signals": [
@@ -2033,9 +2144,9 @@
               },
               {
                 "name": "Seller volume",
-                "earned": 5.5,
+                "earned": 5.4,
                 "possible": 14,
-                "detail": "36 completed sales",
+                "detail": "35 completed sales",
                 "good": true
               },
               {
@@ -2063,7 +2174,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $347.06 median",
+                "detail": "in line with the $344.98 median",
                 "good": true
               },
               {
@@ -2111,7 +2222,7 @@
             ]
           },
           "why": [
-            "seller has 36 sales, below the 100 minimum"
+            "seller has 35 sales, below the 100 minimum"
           ]
         },
         {
@@ -2170,7 +2281,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $347.06 median",
+                "detail": "in line with the $344.98 median",
                 "good": true
               },
               {
@@ -2277,7 +2388,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $347.06 median",
+                "detail": "in line with the $344.98 median",
                 "good": true
               },
               {
@@ -2331,7 +2442,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:01+00:00",
+      "checked_at": "2026-12-12T14:48:12+00:00",
       "all_time_low": 289.95,
       "all_time_high": 549.0
     },
@@ -4728,6 +4839,10 @@
         {
           "t": "2026-12-11T23:29:58+00:00",
           "price": 230.0
+        },
+        {
+          "t": "2026-12-12T14:48:09+00:00",
+          "price": 230.0
         }
       ],
       "name": "OP-16 The Time of Battle",
@@ -4738,7 +4853,7 @@
         "shipping": 10.0,
         "total": 230.0,
         "seller": "good_luck_buys",
-        "seller_score": 752,
+        "seller_score": 753,
         "seller_pct": 100.0,
         "top_rated": false,
         "trust": {
@@ -4757,7 +4872,7 @@
               "name": "Seller volume",
               "earned": 10.1,
               "possible": 14,
-              "detail": "752 completed sales",
+              "detail": "753 completed sales",
               "good": true
             },
             {
@@ -4785,7 +4900,7 @@
               "name": "Price plausibility",
               "earned": 12,
               "possible": 12,
-              "detail": "in line with the $233.76 median",
+              "detail": "in line with the $230.00 median",
               "good": true
             },
             {
@@ -4833,10 +4948,10 @@
           ]
         },
         "purchase": {
-          "score": 58,
+          "score": 57,
           "dud_chance": 0.88,
           "cost_per_pack": 9.58,
-          "baseline_cost_per_pack": 9.74,
+          "baseline_cost_per_pack": 9.58,
           "ev_per_pack": 4.83,
           "verdict": "FAIR",
           "notes": [
@@ -4855,8 +4970,8 @@
           }
         }
       },
-      "considered": 50,
-      "relevant": 14,
+      "considered": 52,
+      "relevant": 15,
       "verified": 8,
       "kept": 1,
       "rejected": [
@@ -4867,7 +4982,7 @@
           "shipping": 0.0,
           "total": 89.99,
           "seller": "dcfonew",
-          "seller_score": 6088,
+          "seller_score": 5969,
           "seller_pct": 99.8,
           "top_rated": false,
           "trust": {
@@ -4889,7 +5004,7 @@
                 "name": "Seller volume",
                 "earned": 13.2,
                 "possible": 14,
-                "detail": "6,088 completed sales",
+                "detail": "5,969 completed sales",
                 "good": true
               },
               {
@@ -4917,7 +5032,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$89.99 is 62% under the $233.76 median",
+                "detail": "$89.99 is 61% under the $230.00 median",
                 "good": false
               },
               {
@@ -4976,7 +5091,7 @@
           "shipping": 0.0,
           "total": 89.99,
           "seller": "dcfonew",
-          "seller_score": 6088,
+          "seller_score": 5969,
           "seller_pct": 99.8,
           "top_rated": false,
           "trust": {
@@ -4998,7 +5113,7 @@
                 "name": "Seller volume",
                 "earned": 13.2,
                 "possible": 14,
-                "detail": "6,088 completed sales",
+                "detail": "5,969 completed sales",
                 "good": true
               },
               {
@@ -5026,7 +5141,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$89.99 is 62% under the $233.76 median",
+                "detail": "$89.99 is 61% under the $230.00 median",
                 "good": false
               },
               {
@@ -5075,6 +5190,113 @@
           },
           "why": [
             "$89.99 is below the $100.00 floor for a genuine sealed box",
+            "item specifics say Language: Japanese"
+          ]
+        },
+        {
+          "title": "One Piece Card Game OP-16 The Time of Battle Booster Box-PRESALE",
+          "url": "https://www.ebay.com/itm/138002536695?_skw=One+Piece+Card+Game+OP-16+Booster+Box&hash=item20219798f7:g:NNkAAeSwk-9rHRlY",
+          "price": 92.89,
+          "shipping": 7.41,
+          "total": 100.3,
+          "seller": "popandpull",
+          "seller_score": 101,
+          "seller_pct": 99.0,
+          "top_rated": false,
+          "trust": {
+            "score": 34,
+            "vetoes": [
+              "item specifics say Language: Japanese"
+            ],
+            "verified": true,
+            "signals": [
+              {
+                "name": "Language verified",
+                "earned": 0,
+                "possible": 18,
+                "detail": "item specifics: Japanese",
+                "good": false
+              },
+              {
+                "name": "Seller volume",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "101 completed sales",
+                "good": true
+              },
+              {
+                "name": "Seller rating",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "99.0% positive",
+                "good": true
+              },
+              {
+                "name": "Returns",
+                "earned": 0,
+                "possible": 12,
+                "detail": "not accepted",
+                "good": false
+              },
+              {
+                "name": "Top Rated Seller",
+                "earned": 0,
+                "possible": 10,
+                "detail": "not Top Rated (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Price plausibility",
+                "earned": 0,
+                "possible": 12,
+                "detail": "$100.30 is 56% under the $230.00 median",
+                "good": false
+              },
+              {
+                "name": "Item specifics",
+                "earned": 4.0,
+                "possible": 8,
+                "detail": "set matches",
+                "good": true
+              },
+              {
+                "name": "eBay category",
+                "earned": 6,
+                "possible": 6,
+                "detail": "listed under trading cards",
+                "good": true
+              },
+              {
+                "name": "Stock level",
+                "earned": 3,
+                "possible": 3,
+                "detail": "10 in stock",
+                "good": true
+              },
+              {
+                "name": "eBay programmes",
+                "earned": 0,
+                "possible": 5,
+                "detail": "none (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Description",
+                "earned": 4,
+                "possible": 4,
+                "detail": "no warning phrases",
+                "good": true
+              },
+              {
+                "name": "Your trusted list",
+                "earned": 0,
+                "possible": 8,
+                "detail": "not on your trusted list (bonus only)",
+                "good": false
+              }
+            ]
+          },
+          "why": [
             "item specifics say Language: Japanese"
           ]
         },
@@ -5135,7 +5357,7 @@
                 "name": "Price plausibility",
                 "earned": 6,
                 "possible": 12,
-                "detail": "$170.00 is well under the $233.76 median \u2014 verify carefully",
+                "detail": "$170.00 is well under the $230.00 median \u2014 verify carefully",
                 "good": false
               },
               {
@@ -5243,7 +5465,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $233.76 median",
+                "detail": "in line with the $230.00 median",
                 "good": true
               },
               {
@@ -5350,7 +5572,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $233.76 median",
+                "detail": "in line with the $230.00 median",
                 "good": true
               },
               {
@@ -5457,7 +5679,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $233.76 median",
+                "detail": "in line with the $230.00 median",
                 "good": true
               },
               {
@@ -5511,7 +5733,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:58+00:00",
+      "checked_at": "2026-12-12T14:48:09+00:00",
       "all_time_low": 206.25,
       "all_time_high": 244.69
     },
@@ -7764,6 +7986,10 @@
         {
           "t": "2026-12-11T23:29:52+00:00",
           "price": 224.95
+        },
+        {
+          "t": "2026-12-12T14:48:04+00:00",
+          "price": 224.95
         }
       ],
       "name": "OP-14 The Azure Sea's Seven",
@@ -7774,7 +8000,7 @@
         "shipping": 0.0,
         "total": 224.95,
         "seller": "brklynboiz",
-        "seller_score": 389,
+        "seller_score": 391,
         "seller_pct": 99.6,
         "top_rated": false,
         "trust": {
@@ -7793,7 +8019,7 @@
               "name": "Seller volume",
               "earned": 9.1,
               "possible": 14,
-              "detail": "389 completed sales",
+              "detail": "391 completed sales",
               "good": true
             },
             {
@@ -7821,7 +8047,7 @@
               "name": "Price plausibility",
               "earned": 6,
               "possible": 12,
-              "detail": "$224.95 is well under the $291.43 median \u2014 verify carefully",
+              "detail": "$224.95 is well under the $290.00 median \u2014 verify carefully",
               "good": false
             },
             {
@@ -7869,14 +8095,14 @@
           ]
         },
         "purchase": {
-          "score": 78,
+          "score": 77,
           "dud_chance": 0.88,
           "cost_per_pack": 9.37,
-          "baseline_cost_per_pack": 12.14,
+          "baseline_cost_per_pack": 12.08,
           "ev_per_pack": 4.83,
           "verdict": "GOOD",
           "notes": [
-            "$9.37/pack is 23% below the $12.14/pack baseline",
+            "$9.37/pack is 22% below the $12.08/pack baseline",
             "estimated $4.83/pack in singles vs $9.37 paid (52% cover) \u2014 estimate, not a measurement",
             "Opening this is negative EV: you would expect back about 52 cents of singles per dollar spent. Buy it to open for fun, not to profit.",
             "top chase $641.01 (Dracule Mihawk) \u2014 2.8x this box; 2 of 8 chases would cover it"
@@ -7891,11 +8117,120 @@
           }
         }
       },
-      "considered": 31,
-      "relevant": 12,
+      "considered": 32,
+      "relevant": 13,
       "verified": 5,
       "kept": 1,
       "rejected": [
+        {
+          "title": "One Piece Card Game OP-14 The Azure Sea's Seven Booster Box-PRESALE",
+          "url": "https://www.ebay.com/itm/138002476702?_skw=One+Piece+Card+Game+OP-14+Booster+Box&hash=item202196ae9e:g:0q0AAeSwWrNrHRGT",
+          "price": 98.99,
+          "shipping": 7.41,
+          "total": 106.4,
+          "seller": "popandpull",
+          "seller_score": 101,
+          "seller_pct": 99.0,
+          "top_rated": false,
+          "trust": {
+            "score": 34,
+            "vetoes": [
+              "$106.40 is below the $178.00 floor for a genuine sealed box",
+              "item specifics say Language: Japanese"
+            ],
+            "verified": true,
+            "signals": [
+              {
+                "name": "Language verified",
+                "earned": 0,
+                "possible": 18,
+                "detail": "item specifics: Japanese",
+                "good": false
+              },
+              {
+                "name": "Seller volume",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "101 completed sales",
+                "good": true
+              },
+              {
+                "name": "Seller rating",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "99.0% positive",
+                "good": true
+              },
+              {
+                "name": "Returns",
+                "earned": 0,
+                "possible": 12,
+                "detail": "not accepted",
+                "good": false
+              },
+              {
+                "name": "Top Rated Seller",
+                "earned": 0,
+                "possible": 10,
+                "detail": "not Top Rated (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Price plausibility",
+                "earned": 0,
+                "possible": 12,
+                "detail": "$106.40 is 63% under the $290.00 median",
+                "good": false
+              },
+              {
+                "name": "Item specifics",
+                "earned": 4.0,
+                "possible": 8,
+                "detail": "set matches",
+                "good": true
+              },
+              {
+                "name": "eBay category",
+                "earned": 6,
+                "possible": 6,
+                "detail": "listed under trading cards",
+                "good": true
+              },
+              {
+                "name": "Stock level",
+                "earned": 3,
+                "possible": 3,
+                "detail": "10 in stock",
+                "good": true
+              },
+              {
+                "name": "eBay programmes",
+                "earned": 0,
+                "possible": 5,
+                "detail": "none (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Description",
+                "earned": 4,
+                "possible": 4,
+                "detail": "no warning phrases",
+                "good": true
+              },
+              {
+                "name": "Your trusted list",
+                "earned": 0,
+                "possible": 8,
+                "detail": "not on your trusted list (bonus only)",
+                "good": false
+              }
+            ]
+          },
+          "why": [
+            "$106.40 is below the $178.00 floor for a genuine sealed box",
+            "item specifics say Language: Japanese"
+          ]
+        },
         {
           "title": "BANDAI One Piece Card Game OP-14 The Seven Heroes of The Blue Sea Booster Box",
           "url": "https://www.ebay.com/itm/267843696463?_skw=One+Piece+Card+Game+OP-14+Booster+Box&hash=item3e5cba774f:g:CG4AAeSwOdBq-L6D",
@@ -7903,7 +8238,7 @@
           "shipping": 0.0,
           "total": 173.74,
           "seller": "myhappyoffice",
-          "seller_score": 370,
+          "seller_score": 372,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -7924,7 +8259,7 @@
                 "name": "Seller volume",
                 "earned": 9.0,
                 "possible": 14,
-                "detail": "370 completed sales",
+                "detail": "372 completed sales",
                 "good": true
               },
               {
@@ -7952,7 +8287,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$173.74 is 40% under the $291.43 median",
+                "detail": "$173.74 is 40% under the $290.00 median",
                 "good": false
               },
               {
@@ -8059,7 +8394,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $291.43 median",
+                "detail": "in line with the $290.00 median",
                 "good": true
               },
               {
@@ -8113,7 +8448,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:52+00:00",
+      "checked_at": "2026-12-12T14:48:04+00:00",
       "all_time_low": 202.78,
       "all_time_high": 290.0
     },
@@ -8128,7 +8463,7 @@
       "rejected": [],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:26+00:00"
+      "checked_at": "2026-12-12T14:47:39+00:00"
     },
     "op02": {
       "history": [
@@ -9451,7 +9786,7 @@
           "shipping": 0.0,
           "total": 145.0,
           "seller": "fede-3489",
-          "seller_score": 189,
+          "seller_score": 190,
           "seller_pct": 99.0,
           "top_rated": false,
           "trust": {
@@ -9472,7 +9807,7 @@
                 "name": "Seller volume",
                 "earned": 8.0,
                 "possible": 14,
-                "detail": "189 completed sales",
+                "detail": "190 completed sales",
                 "good": true
               },
               {
@@ -9768,7 +10103,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:28+00:00",
+      "checked_at": "2026-12-12T14:47:40+00:00",
       "all_time_low": 499.99,
       "all_time_high": 664.85
     },
@@ -10836,7 +11171,7 @@
       "rejected": [],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:28+00:00",
+      "checked_at": "2026-12-12T14:47:41+00:00",
       "all_time_low": 490.0,
       "all_time_high": 606.79
     },
@@ -13173,6 +13508,10 @@
         {
           "t": "2026-12-11T23:29:30+00:00",
           "price": 527.53
+        },
+        {
+          "t": "2026-12-12T14:47:43+00:00",
+          "price": 527.53
         }
       ],
       "name": "OP-04 Kingdoms of Intrigue",
@@ -13522,7 +13861,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:30+00:00",
+      "checked_at": "2026-12-12T14:47:43+00:00",
       "all_time_low": 426.53,
       "all_time_high": 527.53
     },
@@ -13743,7 +14082,7 @@
       ],
       "name": "OP-05 Awakening of the New Era",
       "current": null,
-      "considered": 48,
+      "considered": 50,
       "relevant": 4,
       "verified": 4,
       "kept": 0,
@@ -13755,7 +14094,7 @@
           "shipping": 0.0,
           "total": 133.99,
           "seller": "wonder5136",
-          "seller_score": 4767,
+          "seller_score": 4772,
           "seller_pct": 99.8,
           "top_rated": true,
           "trust": {
@@ -13776,7 +14115,7 @@
                 "name": "Seller volume",
                 "earned": 12.9,
                 "possible": 14,
-                "detail": "4,767 completed sales",
+                "detail": "4,772 completed sales",
                 "good": true
               },
               {
@@ -13862,7 +14201,7 @@
           "shipping": 0.0,
           "total": 139.98,
           "seller": "pengsupply",
-          "seller_score": 472,
+          "seller_score": 478,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -13883,7 +14222,7 @@
                 "name": "Seller volume",
                 "earned": 9.4,
                 "possible": 14,
-                "detail": "472 completed sales",
+                "detail": "478 completed sales",
                 "good": true
               },
               {
@@ -13969,7 +14308,7 @@
           "shipping": 0.0,
           "total": 139.99,
           "seller": "werknor",
-          "seller_score": 1425,
+          "seller_score": 1432,
           "seller_pct": 99.9,
           "top_rated": false,
           "trust": {
@@ -13990,7 +14329,7 @@
                 "name": "Seller volume",
                 "earned": 11.0,
                 "possible": 14,
-                "detail": "1,425 completed sales",
+                "detail": "1,432 completed sales",
                 "good": true
               },
               {
@@ -14076,7 +14415,7 @@
           "shipping": 0.0,
           "total": 430.89,
           "seller": "genuine_sellers",
-          "seller_score": 457,
+          "seller_score": 458,
           "seller_pct": 93.6,
           "top_rated": false,
           "trust": {
@@ -14097,7 +14436,7 @@
                 "name": "Seller volume",
                 "earned": 9.3,
                 "possible": 14,
-                "detail": "457 completed sales",
+                "detail": "458 completed sales",
                 "good": true
               },
               {
@@ -14179,7 +14518,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:32+00:00",
+      "checked_at": "2026-12-12T14:47:45+00:00",
       "all_time_low": 339.95,
       "all_time_high": 435.91
     },
@@ -16516,6 +16855,10 @@
         {
           "t": "2026-12-11T23:29:35+00:00",
           "price": 352.99
+        },
+        {
+          "t": "2026-12-12T14:47:47+00:00",
+          "price": 352.99
         }
       ],
       "name": "OP-06 Wings of the Captain",
@@ -16526,7 +16869,7 @@
         "shipping": 12.99,
         "total": 352.99,
         "seller": "jkcollections36",
-        "seller_score": 359,
+        "seller_score": 361,
         "seller_pct": 100.0,
         "top_rated": false,
         "trust": {
@@ -16543,9 +16886,9 @@
             },
             {
               "name": "Seller volume",
-              "earned": 8.9,
+              "earned": 9.0,
               "possible": 14,
-              "detail": "359 completed sales",
+              "detail": "361 completed sales",
               "good": true
             },
             {
@@ -16643,7 +16986,7 @@
           }
         }
       },
-      "considered": 21,
+      "considered": 22,
       "relevant": 10,
       "verified": 5,
       "kept": 1,
@@ -16865,7 +17208,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:35+00:00",
+      "checked_at": "2026-12-12T14:47:47+00:00",
       "all_time_low": 352.99,
       "all_time_high": 499.99
     },
@@ -19202,6 +19545,10 @@
         {
           "t": "2026-12-11T23:29:37+00:00",
           "price": 296.52
+        },
+        {
+          "t": "2026-12-12T14:47:49+00:00",
+          "price": 296.52
         }
       ],
       "name": "OP-07 500 Years Into the Future",
@@ -19336,7 +19683,7 @@
       "rejected": [],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:37+00:00",
+      "checked_at": "2026-12-12T14:47:49+00:00",
       "all_time_low": 296.52,
       "all_time_high": 499.99
     },
@@ -21673,6 +22020,10 @@
         {
           "t": "2026-12-11T23:29:39+00:00",
           "price": 226.52
+        },
+        {
+          "t": "2026-12-12T14:47:51+00:00",
+          "price": 226.52
         }
       ],
       "name": "OP-08 Two Legends",
@@ -21800,7 +22151,7 @@
           }
         }
       },
-      "considered": 26,
+      "considered": 27,
       "relevant": 10,
       "verified": 5,
       "kept": 1,
@@ -21919,13 +22270,13 @@
           "shipping": 7.53,
           "total": 247.53,
           "seller": "popcorntcg",
-          "seller_score": 79,
+          "seller_score": 83,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
             "score": 74,
             "vetoes": [
-              "seller has 79 sales, below the 100 minimum"
+              "seller has 83 sales, below the 100 minimum"
             ],
             "verified": true,
             "signals": [
@@ -21940,7 +22291,7 @@
                 "name": "Seller volume",
                 "earned": 6.7,
                 "possible": 14,
-                "detail": "79 completed sales",
+                "detail": "83 completed sales",
                 "good": true
               },
               {
@@ -22016,13 +22367,13 @@
             ]
           },
           "why": [
-            "seller has 79 sales, below the 100 minimum"
+            "seller has 83 sales, below the 100 minimum"
           ]
         }
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:39+00:00",
+      "checked_at": "2026-12-12T14:47:51+00:00",
       "all_time_low": 226.52,
       "all_time_high": 306.98
     },
@@ -22503,6 +22854,10 @@
         {
           "t": "2026-12-11T23:29:42+00:00",
           "price": 540.0
+        },
+        {
+          "t": "2026-12-12T14:47:54+00:00",
+          "price": 540.0
         }
       ],
       "name": "OP-09 Emperors in the New World",
@@ -22638,11 +22993,11 @@
         {
           "title": "Booster Box 24 Packs OP-09 Four Emperors One Piece Trading Card Game Set",
           "url": "https://www.ebay.com/itm/377710109949?_skw=One+Piece+Card+Game+OP-09+Booster+Box&hash=item57f146e4fd:g:izMAAeSw0m5rFc1P",
-          "price": 282.59,
+          "price": 313.99,
           "shipping": 0.0,
-          "total": 282.59,
+          "total": 313.99,
           "seller": "lynes-30",
-          "seller_score": 365,
+          "seller_score": 366,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -22663,7 +23018,7 @@
                 "name": "Seller volume",
                 "earned": 9.0,
                 "possible": 14,
-                "detail": "365 completed sales",
+                "detail": "366 completed sales",
                 "good": true
               },
               {
@@ -22691,7 +23046,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$282.59 is 49% under the $549.99 median",
+                "detail": "$313.99 is 43% under the $549.99 median",
                 "good": false
               },
               {
@@ -22745,7 +23100,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:42+00:00",
+      "checked_at": "2026-12-12T14:47:54+00:00",
       "all_time_low": 540.0,
       "all_time_high": 605.55
     },
@@ -25082,6 +25437,10 @@
         {
           "t": "2026-12-11T23:29:44+00:00",
           "price": 249.99
+        },
+        {
+          "t": "2026-12-12T14:47:56+00:00",
+          "price": 249.99
         }
       ],
       "name": "OP-10 Royal Blood",
@@ -25092,7 +25451,7 @@
         "shipping": 0.0,
         "total": 249.99,
         "seller": "crondizzle",
-        "seller_score": 949,
+        "seller_score": 943,
         "seller_pct": 100.0,
         "top_rated": false,
         "trust": {
@@ -25111,7 +25470,7 @@
               "name": "Seller volume",
               "earned": 10.4,
               "possible": 14,
-              "detail": "949 completed sales",
+              "detail": "943 completed sales",
               "good": true
             },
             {
@@ -25221,7 +25580,7 @@
           "shipping": 0.0,
           "total": 164.19,
           "seller": "amped_97",
-          "seller_score": 29036,
+          "seller_score": 29051,
           "seller_pct": 99.0,
           "top_rated": false,
           "trust": {
@@ -25240,7 +25599,7 @@
                 "name": "Seller volume",
                 "earned": 14.0,
                 "possible": 14,
-                "detail": "29,036 completed sales",
+                "detail": "29,051 completed sales",
                 "good": true
               },
               {
@@ -25433,13 +25792,13 @@
           "shipping": 7.53,
           "total": 257.52,
           "seller": "popcorntcg",
-          "seller_score": 82,
+          "seller_score": 79,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
             "score": 74,
             "vetoes": [
-              "seller has 82 sales, below the 100 minimum"
+              "seller has 79 sales, below the 100 minimum"
             ],
             "verified": true,
             "signals": [
@@ -25454,7 +25813,7 @@
                 "name": "Seller volume",
                 "earned": 6.7,
                 "possible": 14,
-                "detail": "82 completed sales",
+                "detail": "79 completed sales",
                 "good": true
               },
               {
@@ -25530,13 +25889,13 @@
             ]
           },
           "why": [
-            "seller has 82 sales, below the 100 minimum"
+            "seller has 79 sales, below the 100 minimum"
           ]
         }
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:44+00:00",
+      "checked_at": "2026-12-12T14:47:56+00:00",
       "all_time_low": 207.94,
       "all_time_high": 299.0
     },
@@ -26281,6 +26640,10 @@
         {
           "t": "2026-12-11T23:29:46+00:00",
           "price": 457.53
+        },
+        {
+          "t": "2026-12-12T14:47:58+00:00",
+          "price": 457.53
         }
       ],
       "name": "OP-11 A Fist of Divine Speed",
@@ -26420,7 +26783,7 @@
           "shipping": 0.0,
           "total": 160.0,
           "seller": "flume.b32",
-          "seller_score": 291,
+          "seller_score": 292,
           "seller_pct": 99.3,
           "top_rated": false,
           "trust": {
@@ -26441,7 +26804,7 @@
                 "name": "Seller volume",
                 "earned": 8.6,
                 "possible": 14,
-                "detail": "291 completed sales",
+                "detail": "292 completed sales",
                 "good": true
               },
               {
@@ -26846,7 +27209,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:46+00:00",
+      "checked_at": "2026-12-12T14:47:58+00:00",
       "all_time_low": 457.53,
       "all_time_high": 606.99
     },
@@ -29183,6 +29546,10 @@
         {
           "t": "2026-12-11T23:29:48+00:00",
           "price": 305.0
+        },
+        {
+          "t": "2026-12-12T14:48:00+00:00",
+          "price": 305.0
         }
       ],
       "name": "OP-12 Legacy of the Master",
@@ -29322,7 +29689,7 @@
           "shipping": 0.0,
           "total": 190.49,
           "seller": "savvy63",
-          "seller_score": 218,
+          "seller_score": 223,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -29341,7 +29708,7 @@
                 "name": "Seller volume",
                 "earned": 8.2,
                 "possible": 14,
-                "detail": "218 completed sales",
+                "detail": "223 completed sales",
                 "good": true
               },
               {
@@ -29637,7 +30004,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:48+00:00",
+      "checked_at": "2026-12-12T14:48:00+00:00",
       "all_time_low": 262.58,
       "all_time_high": 499.99
     },
@@ -31750,6 +32117,10 @@
         {
           "t": "2026-12-11T23:29:50+00:00",
           "price": 399.99
+        },
+        {
+          "t": "2026-12-12T14:48:02+00:00",
+          "price": 399.99
         }
       ],
       "name": "OP-13 Carrying On His Will",
@@ -31760,7 +32131,7 @@
         "shipping": 0.0,
         "total": 399.99,
         "seller": "theyassawygroup",
-        "seller_score": 2621,
+        "seller_score": 2629,
         "seller_pct": 100.0,
         "top_rated": false,
         "trust": {
@@ -31779,7 +32150,7 @@
               "name": "Seller volume",
               "earned": 12.0,
               "possible": 14,
-              "detail": "2,621 completed sales",
+              "detail": "2,629 completed sales",
               "good": true
             },
             {
@@ -31807,7 +32178,7 @@
               "name": "Price plausibility",
               "earned": 12,
               "possible": 12,
-              "detail": "in line with the $462.47 median",
+              "detail": "in line with the $458.00 median",
               "good": true
             },
             {
@@ -31858,11 +32229,11 @@
           "score": 62,
           "dud_chance": 0.88,
           "cost_per_pack": 16.67,
-          "baseline_cost_per_pack": 19.27,
+          "baseline_cost_per_pack": 19.08,
           "ev_per_pack": 4.83,
           "verdict": "FAIR",
           "notes": [
-            "$16.67/pack is 14% below the $19.27/pack baseline",
+            "$16.67/pack is 13% below the $19.08/pack baseline",
             "estimated $4.83/pack in singles vs $16.67 paid (29% cover) \u2014 estimate, not a measurement",
             "Opening this is negative EV: you would expect back about 29 cents of singles per dollar spent. Buy it to open for fun, not to profit.",
             "top chase $8,000.00 (Monkey.D.Luffy) \u2014 20.0x this box; 3 of 8 chases would cover it"
@@ -31877,8 +32248,8 @@
           }
         }
       },
-      "considered": 57,
-      "relevant": 14,
+      "considered": 58,
+      "relevant": 15,
       "verified": 5,
       "kept": 1,
       "rejected": [
@@ -31889,7 +32260,7 @@
           "shipping": 0.0,
           "total": 120.97,
           "seller": "onpiececard",
-          "seller_score": 3458,
+          "seller_score": 3462,
           "seller_pct": 99.7,
           "top_rated": true,
           "trust": {
@@ -31910,7 +32281,7 @@
                 "name": "Seller volume",
                 "earned": 12.4,
                 "possible": 14,
-                "detail": "3,458 completed sales",
+                "detail": "3,462 completed sales",
                 "good": true
               },
               {
@@ -31938,7 +32309,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$120.97 is 74% under the $462.47 median",
+                "detail": "$120.97 is 74% under the $458.00 median",
                 "good": false
               },
               {
@@ -31996,7 +32367,7 @@
           "shipping": 0.0,
           "total": 120.99,
           "seller": "chuangxinhe",
-          "seller_score": 2865,
+          "seller_score": 2869,
           "seller_pct": 99.9,
           "top_rated": false,
           "trust": {
@@ -32017,7 +32388,7 @@
                 "name": "Seller volume",
                 "earned": 12.1,
                 "possible": 14,
-                "detail": "2,865 completed sales",
+                "detail": "2,869 completed sales",
                 "good": true
               },
               {
@@ -32045,7 +32416,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$120.99 is 74% under the $462.47 median",
+                "detail": "$120.99 is 74% under the $458.00 median",
                 "good": false
               },
               {
@@ -32067,6 +32438,113 @@
                 "earned": 3,
                 "possible": 3,
                 "detail": "5 in stock",
+                "good": true
+              },
+              {
+                "name": "eBay programmes",
+                "earned": 0,
+                "possible": 5,
+                "detail": "none (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Description",
+                "earned": 4,
+                "possible": 4,
+                "detail": "no warning phrases",
+                "good": true
+              },
+              {
+                "name": "Your trusted list",
+                "earned": 0,
+                "possible": 8,
+                "detail": "not on your trusted list (bonus only)",
+                "good": false
+              }
+            ]
+          },
+          "why": [
+            "item specifics say Language: Japanese"
+          ]
+        },
+        {
+          "title": "One Piece Card Game OP-13 Carrying on His Will Booster Box-PRESALE",
+          "url": "https://www.ebay.com/itm/138002349164?_skw=One+Piece+Card+Game+OP-13+Booster+Box&hash=item202194bc6c:g:zGoAAeSwo51rHP1a",
+          "price": 169.89,
+          "shipping": 7.41,
+          "total": 177.3,
+          "seller": "popandpull",
+          "seller_score": 101,
+          "seller_pct": 99.0,
+          "top_rated": false,
+          "trust": {
+            "score": 34,
+            "vetoes": [
+              "item specifics say Language: Japanese"
+            ],
+            "verified": true,
+            "signals": [
+              {
+                "name": "Language verified",
+                "earned": 0,
+                "possible": 18,
+                "detail": "item specifics: Japanese",
+                "good": false
+              },
+              {
+                "name": "Seller volume",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "101 completed sales",
+                "good": true
+              },
+              {
+                "name": "Seller rating",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "99.0% positive",
+                "good": true
+              },
+              {
+                "name": "Returns",
+                "earned": 0,
+                "possible": 12,
+                "detail": "not accepted",
+                "good": false
+              },
+              {
+                "name": "Top Rated Seller",
+                "earned": 0,
+                "possible": 10,
+                "detail": "not Top Rated (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Price plausibility",
+                "earned": 0,
+                "possible": 12,
+                "detail": "$177.30 is 61% under the $458.00 median",
+                "good": false
+              },
+              {
+                "name": "Item specifics",
+                "earned": 4.0,
+                "possible": 8,
+                "detail": "set matches",
+                "good": true
+              },
+              {
+                "name": "eBay category",
+                "earned": 6,
+                "possible": 6,
+                "detail": "listed under trading cards",
+                "good": true
+              },
+              {
+                "name": "Stock level",
+                "earned": 3,
+                "possible": 3,
+                "detail": "10 in stock",
                 "good": true
               },
               {
@@ -32152,7 +32630,7 @@
                 "name": "Price plausibility",
                 "earned": 6,
                 "possible": 12,
-                "detail": "$333.99 is well under the $462.47 median \u2014 verify carefully",
+                "detail": "$333.99 is well under the $458.00 median \u2014 verify carefully",
                 "good": false
               },
               {
@@ -32206,7 +32684,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:50+00:00",
+      "checked_at": "2026-12-12T14:48:02+00:00",
       "all_time_low": 377.53,
       "all_time_high": 568.0
     },
@@ -34519,6 +34997,10 @@
         {
           "t": "2026-12-11T23:29:55+00:00",
           "price": 250.0
+        },
+        {
+          "t": "2026-12-12T14:48:06+00:00",
+          "price": 250.0
         }
       ],
       "name": "OP-15 The Adventure on God's Island",
@@ -34529,7 +35011,7 @@
         "shipping": 10.0,
         "total": 250.0,
         "seller": "good_luck_buys",
-        "seller_score": 752,
+        "seller_score": 753,
         "seller_pct": 100.0,
         "top_rated": false,
         "trust": {
@@ -34548,7 +35030,7 @@
               "name": "Seller volume",
               "earned": 10.1,
               "possible": 14,
-              "detail": "752 completed sales",
+              "detail": "753 completed sales",
               "good": true
             },
             {
@@ -34576,7 +35058,7 @@
               "name": "Price plausibility",
               "earned": 12,
               "possible": 12,
-              "detail": "in line with the $250.00 median",
+              "detail": "in line with the $248.82 median",
               "good": true
             },
             {
@@ -34627,7 +35109,7 @@
           "score": 56,
           "dud_chance": 0.88,
           "cost_per_pack": 10.42,
-          "baseline_cost_per_pack": 10.42,
+          "baseline_cost_per_pack": 10.37,
           "ev_per_pack": 4.83,
           "verdict": "FAIR",
           "notes": [
@@ -34647,7 +35129,7 @@
         }
       },
       "considered": 41,
-      "relevant": 7,
+      "relevant": 8,
       "verified": 5,
       "kept": 1,
       "rejected": [
@@ -34658,7 +35140,7 @@
           "shipping": 8.0,
           "total": 77.0,
           "seller": "cscsportscards31",
-          "seller_score": 5557,
+          "seller_score": 5559,
           "seller_pct": 99.9,
           "top_rated": false,
           "trust": {
@@ -34677,7 +35159,7 @@
                 "name": "Seller volume",
                 "earned": 13.1,
                 "possible": 14,
-                "detail": "5,557 completed sales",
+                "detail": "5,559 completed sales",
                 "good": true
               },
               {
@@ -34705,7 +35187,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$77.00 is 69% under the $250.00 median",
+                "detail": "$77.00 is 69% under the $248.82 median",
                 "good": false
               },
               {
@@ -34757,13 +35239,120 @@
           ]
         },
         {
+          "title": "One Piece Card Game OP-15 Adventure on Kami's Island Booster Box-PRESALE",
+          "url": "https://www.ebay.com/itm/138002508269?_skw=One+Piece+Card+Game+OP-15+Booster+Box&hash=item20219729ed:g:MU4AAeSwg2xrHRRh",
+          "price": 93.89,
+          "shipping": 7.41,
+          "total": 101.3,
+          "seller": "popandpull",
+          "seller_score": 101,
+          "seller_pct": 99.0,
+          "top_rated": false,
+          "trust": {
+            "score": 34,
+            "vetoes": [
+              "item specifics say Language: Japanese"
+            ],
+            "verified": true,
+            "signals": [
+              {
+                "name": "Language verified",
+                "earned": 0,
+                "possible": 18,
+                "detail": "item specifics: Japanese",
+                "good": false
+              },
+              {
+                "name": "Seller volume",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "101 completed sales",
+                "good": true
+              },
+              {
+                "name": "Seller rating",
+                "earned": 7.0,
+                "possible": 14,
+                "detail": "99.0% positive",
+                "good": true
+              },
+              {
+                "name": "Returns",
+                "earned": 0,
+                "possible": 12,
+                "detail": "not accepted",
+                "good": false
+              },
+              {
+                "name": "Top Rated Seller",
+                "earned": 0,
+                "possible": 10,
+                "detail": "not Top Rated (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Price plausibility",
+                "earned": 0,
+                "possible": 12,
+                "detail": "$101.30 is 59% under the $248.82 median",
+                "good": false
+              },
+              {
+                "name": "Item specifics",
+                "earned": 4.0,
+                "possible": 8,
+                "detail": "set matches",
+                "good": true
+              },
+              {
+                "name": "eBay category",
+                "earned": 6,
+                "possible": 6,
+                "detail": "listed under trading cards",
+                "good": true
+              },
+              {
+                "name": "Stock level",
+                "earned": 3,
+                "possible": 3,
+                "detail": "10 in stock",
+                "good": true
+              },
+              {
+                "name": "eBay programmes",
+                "earned": 0,
+                "possible": 5,
+                "detail": "none (bonus only)",
+                "good": false
+              },
+              {
+                "name": "Description",
+                "earned": 4,
+                "possible": 4,
+                "detail": "no warning phrases",
+                "good": true
+              },
+              {
+                "name": "Your trusted list",
+                "earned": 0,
+                "possible": 8,
+                "detail": "not on your trusted list (bonus only)",
+                "good": false
+              }
+            ]
+          },
+          "why": [
+            "item specifics say Language: Japanese"
+          ]
+        },
+        {
           "title": "Bandai - One Piece Card Game Booster Box - Adventure on KAMI\u2019s Island - OP-15",
           "url": "https://www.ebay.com/itm/389795206517?_skw=One+Piece+Card+Game+OP-15+Booster+Box&hash=item5ac19ad575:g:Vm4AAeSwciNrGR1S",
           "price": 97.99,
           "shipping": 7.5,
           "total": 105.49,
           "seller": "goods-seller",
-          "seller_score": 475909,
+          "seller_score": 475824,
           "seller_pct": 99.9,
           "top_rated": false,
           "trust": {
@@ -34782,7 +35371,7 @@
                 "name": "Seller volume",
                 "earned": 14.0,
                 "possible": 14,
-                "detail": "475,909 completed sales",
+                "detail": "475,824 completed sales",
                 "good": true
               },
               {
@@ -34810,7 +35399,7 @@
                 "name": "Price plausibility",
                 "earned": 0,
                 "possible": 12,
-                "detail": "$105.49 is 58% under the $250.00 median",
+                "detail": "$105.49 is 58% under the $248.82 median",
                 "good": false
               },
               {
@@ -34917,7 +35506,7 @@
                 "name": "Price plausibility",
                 "earned": 12,
                 "possible": 12,
-                "detail": "in line with the $250.00 median",
+                "detail": "in line with the $248.82 median",
                 "good": true
               },
               {
@@ -34967,118 +35556,11 @@
           "why": [
             "seller has 15 sales, below the 100 minimum"
           ]
-        },
-        {
-          "title": "Bandai One Piece Card Game Adventure on Kami's Island OP15-EB04 Booster Box EN",
-          "url": "https://www.ebay.com/itm/198791256123?_skw=One+Piece+Card+Game+OP-15+Booster+Box&hash=item2e48e1d83b:g:aiwAAeSwfvBq9rEC",
-          "price": 260.0,
-          "shipping": 12.64,
-          "total": 272.64,
-          "seller": "alf_835498",
-          "seller_score": 2,
-          "seller_pct": 100.0,
-          "top_rated": false,
-          "trust": {
-            "score": 69,
-            "vetoes": [
-              "seller has 2 sales, below the 100 minimum"
-            ],
-            "verified": true,
-            "signals": [
-              {
-                "name": "Language verified",
-                "earned": 18,
-                "possible": 18,
-                "detail": "item specifics: English",
-                "good": true
-              },
-              {
-                "name": "Seller volume",
-                "earned": 1.7,
-                "possible": 14,
-                "detail": "2 completed sales",
-                "good": true
-              },
-              {
-                "name": "Seller rating",
-                "earned": 14.0,
-                "possible": 14,
-                "detail": "100.0% positive",
-                "good": true
-              },
-              {
-                "name": "Returns",
-                "earned": 0,
-                "possible": 12,
-                "detail": "not accepted",
-                "good": false
-              },
-              {
-                "name": "Top Rated Seller",
-                "earned": 0,
-                "possible": 10,
-                "detail": "not Top Rated (bonus only)",
-                "good": false
-              },
-              {
-                "name": "Price plausibility",
-                "earned": 12,
-                "possible": 12,
-                "detail": "in line with the $250.00 median",
-                "good": true
-              },
-              {
-                "name": "Item specifics",
-                "earned": 4.0,
-                "possible": 8,
-                "detail": "set matches",
-                "good": true
-              },
-              {
-                "name": "eBay category",
-                "earned": 6,
-                "possible": 6,
-                "detail": "listed under trading cards",
-                "good": true
-              },
-              {
-                "name": "Stock level",
-                "earned": 3,
-                "possible": 3,
-                "detail": "1 in stock",
-                "good": true
-              },
-              {
-                "name": "eBay programmes",
-                "earned": 0,
-                "possible": 5,
-                "detail": "none (bonus only)",
-                "good": false
-              },
-              {
-                "name": "Description",
-                "earned": 4,
-                "possible": 4,
-                "detail": "no warning phrases",
-                "good": true
-              },
-              {
-                "name": "Your trusted list",
-                "earned": 0,
-                "possible": 8,
-                "detail": "not on your trusted list (bonus only)",
-                "good": false
-              }
-            ]
-          },
-          "why": [
-            "seller has 2 sales, below the 100 minimum"
-          ]
         }
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:29:55+00:00",
+      "checked_at": "2026-12-12T14:48:06+00:00",
       "all_time_low": 146.49,
       "all_time_high": 399.99
     },
@@ -35699,7 +36181,7 @@
           "shipping": 0.0,
           "total": 199.95,
           "seller": "tim_nitro",
-          "seller_score": 859,
+          "seller_score": 861,
           "seller_pct": 100.0,
           "top_rated": false,
           "trust": {
@@ -35720,7 +36202,7 @@
                 "name": "Seller volume",
                 "earned": 10.3,
                 "possible": 14,
-                "detail": "859 completed sales",
+                "detail": "861 completed sales",
                 "good": true
               },
               {
@@ -35802,7 +36284,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:02+00:00",
+      "checked_at": "2026-12-12T14:48:12+00:00",
       "all_time_low": 390.0,
       "all_time_high": 403.0
     },
@@ -35929,7 +36411,7 @@
           "shipping": 0.0,
           "total": 85.99,
           "seller": "werknor",
-          "seller_score": 1425,
+          "seller_score": 1432,
           "seller_pct": 99.9,
           "top_rated": false,
           "trust": {
@@ -35950,7 +36432,7 @@
                 "name": "Seller volume",
                 "earned": 11.0,
                 "possible": 14,
-                "detail": "1,425 completed sales",
+                "detail": "1,432 completed sales",
                 "good": true
               },
               {
@@ -36032,7 +36514,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:03+00:00"
+      "checked_at": "2026-12-12T14:48:13+00:00"
     },
     "eb03": {
       "history": [
@@ -38292,7 +38774,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:05+00:00",
+      "checked_at": "2026-12-12T14:48:15+00:00",
       "all_time_low": 300.0,
       "all_time_high": 384.68
     },
@@ -38415,7 +38897,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:06+00:00"
+      "checked_at": "2026-12-12T14:48:16+00:00"
     },
     "prb02": {
       "history": [
@@ -40694,6 +41176,10 @@
         {
           "t": "2026-12-11T23:30:08+00:00",
           "price": 360.0
+        },
+        {
+          "t": "2026-12-12T14:48:18+00:00",
+          "price": 360.0
         }
       ],
       "name": "PRB-02 One Piece Card The Best Vol.2",
@@ -40821,7 +41307,7 @@
           }
         }
       },
-      "considered": 74,
+      "considered": 73,
       "relevant": 9,
       "verified": 5,
       "kept": 1,
@@ -40833,7 +41319,7 @@
           "shipping": 0.0,
           "total": 67.99,
           "seller": "dcfonew",
-          "seller_score": 6088,
+          "seller_score": 5969,
           "seller_pct": 99.8,
           "top_rated": false,
           "trust": {
@@ -40854,7 +41340,7 @@
                 "name": "Seller volume",
                 "earned": 13.2,
                 "possible": 14,
-                "detail": "6,088 completed sales",
+                "detail": "5,969 completed sales",
                 "good": true
               },
               {
@@ -41043,7 +41529,7 @@
       ],
       "min_trust_score": 70,
       "error": null,
-      "checked_at": "2026-12-11T23:30:08+00:00",
+      "checked_at": "2026-12-12T14:48:18+00:00",
       "all_time_low": 345.0,
       "all_time_high": 419.95
     }
@@ -41053,11 +41539,11 @@
     "planned": 99.98,
     "committed": 2425.86,
     "realised": 78.35,
-    "unrealised_gross": 2586.39,
-    "unrealised_gross_all": 3588.22,
-    "unrealised_net": 2194.47,
-    "position_gross": 338.86,
-    "position_net": -53.06,
+    "unrealised_gross": 2587.03,
+    "unrealised_gross_all": 3588.58,
+    "unrealised_net": 2195.07,
+    "position_gross": 339.5,
+    "position_net": -52.46,
     "roi_pct": -2.3,
     "fee_pct": 13.25,
     "by_category": {
@@ -41082,15 +41568,15 @@
         "spent": 465.04,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 37.01,
-        "net": -428.03
+        "held": 37.3,
+        "net": -427.74
       },
       "op17": {
         "spent": 647.84,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 383.21,
-        "net": -264.63
+        "held": 383.16,
+        "net": -264.68
       },
       "other-tcg": {
         "spent": 90.69,
@@ -41152,29 +41638,29 @@
         "spent": 0.0,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 0.3,
-        "net": 0.3
+        "held": 0.29,
+        "net": 0.29
       },
       "p": {
         "spent": 0.0,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 11.12,
-        "net": 11.12
+        "held": 11.06,
+        "net": 11.06
       },
       "promo": {
         "spent": 0.0,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 17.91,
-        "net": 17.91
+        "held": 17.85,
+        "net": 17.85
       },
       "st27": {
         "spent": 0.0,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 68.84,
-        "net": 68.84
+        "held": 68.7,
+        "net": 68.7
       },
       "st32": {
         "spent": 0.0,
@@ -41194,8 +41680,8 @@
         "spent": 0.0,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 164.24,
-        "net": 164.24
+        "held": 164.22,
+        "net": 164.22
       },
       "msallsunday": {
         "spent": 26.49,
@@ -41208,16 +41694,16 @@
         "spent": 32.4,
         "planned": 0.0,
         "realised": 0.0,
-        "held": 860.29,
-        "net": 827.89
+        "held": 860.94,
+        "net": 828.54
       }
     },
     "card_prices_applied": 163,
-    "card_prices_at": "2026-12-11T23:29:26+00:00",
+    "card_prices_at": "2026-12-12T14:47:38+00:00",
     "last_expense_date": "2026-09-24",
-    "expenses_stale_days": 78,
+    "expenses_stale_days": 79,
     "collection_synced": "2026-09-28,2026-09-28,2026-09-28",
-    "collection_stale_days": 74,
+    "collection_stale_days": 75,
     "holdings": [
       {
         "id": "ms-all-sunday-sp",
@@ -41241,7 +41727,7 @@
             "share": 0.9324,
             "note": "455 of 488 graded copies. REPRICED 2026-09-29 from $1,150: only TWO PSA 10 OP14-084 SP asks exist on eBay, $509.99 and $1,099.99, so $805 is their midpoint. The old figure was the top of a two-listing market.",
             "net_if_sold": 697.94,
-            "position_net": 211.53
+            "position_net": 212.13
           },
           {
             "label": "PSA 9",
@@ -41249,7 +41735,7 @@
             "share": 0.0451,
             "note": "Only one on record: $760 on 2026-07-05 when 10s were $1,725, i.e. 44% of a 10. At or below raw.",
             "net_if_sold": 433.35,
-            "position_net": -53.06
+            "position_net": -52.46
           },
           {
             "label": "PSA 8 or lower",
@@ -41257,7 +41743,7 @@
             "share": 0.0225,
             "note": "One sold 2026-08-02 at $510, under what raw was fetching that week.",
             "net_if_sold": 442.02,
-            "position_net": -44.39
+            "position_net": -43.79
           }
         ]
       },
@@ -41435,8 +41921,8 @@
         "id": "st27-005-707128",
         "name": "ST27-005 Marshall.D.Teach (ST27-005) (SP)",
         "status": "owned",
-        "estimate": 79.81,
-        "net_if_sold": 68.84,
+        "estimate": 79.65,
+        "net_if_sold": 68.7,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -41486,8 +41972,8 @@
         "id": "op17-022-707121",
         "name": "OP17-022 Shanks (022) (Alternate Art)",
         "status": "owned",
-        "estimate": 51.4,
-        "net_if_sold": 44.19,
+        "estimate": 50.64,
+        "net_if_sold": 43.53,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -41517,6 +42003,23 @@
         "scenarios": []
       },
       {
+        "id": "op17-114-712116",
+        "name": "OP17-114 Sweet 3 Generals (Alternate Art)",
+        "status": "owned",
+        "estimate": 46.59,
+        "net_if_sold": 40.02,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 3,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 51.93,
+        "tcgplayer_id": 712116,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/712116",
+        "scenarios": []
+      },
+      {
         "id": "010-123-213011",
         "name": "010/123 Raichu - 10/123 (Cracked Ice Holo)",
         "status": "owned",
@@ -41531,23 +42034,6 @@
         "estimate_manual": 36.77,
         "tcgplayer_id": 213011,
         "tcgplayer_url": "https://www.tcgplayer.com/product/213011",
-        "scenarios": []
-      },
-      {
-        "id": "op17-114-712116",
-        "name": "OP17-114 Sweet 3 Generals (Alternate Art)",
-        "status": "owned",
-        "estimate": 45.3,
-        "net_if_sold": 38.9,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 3,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 51.93,
-        "tcgplayer_id": 712116,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/712116",
         "scenarios": []
       },
       {
@@ -41656,8 +42142,8 @@
         "id": "op17-020-705923",
         "name": "OP17-020 Shanks (020) (Alternate Art)",
         "status": "owned",
-        "estimate": 27.56,
-        "net_if_sold": 23.51,
+        "estimate": 27.5,
+        "net_if_sold": 23.46,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -41704,11 +42190,28 @@
         "scenarios": []
       },
       {
+        "id": "op16-022-696007",
+        "name": "OP16-022 Monkey.D.Luffy (022) (Alternate Art)",
+        "status": "owned",
+        "estimate": 25.25,
+        "net_if_sold": 21.5,
+        "liquid": false,
+        "source": "The Time of Battle \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 33.36,
+        "tcgplayer_id": 696007,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/696007",
+        "scenarios": []
+      },
+      {
         "id": "op17-039-710591",
         "name": "OP17-039 Rocks.D.Xebec (039) (Alternate Art)",
         "status": "owned",
-        "estimate": 25.83,
-        "net_if_sold": 22.01,
+        "estimate": 25.11,
+        "net_if_sold": 21.38,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -41721,20 +42224,20 @@
         "scenarios": []
       },
       {
-        "id": "op16-022-696007",
-        "name": "OP16-022 Monkey.D.Luffy (022) (Alternate Art)",
+        "id": "op17-079-707124",
+        "name": "OP17-079 Monkey.D.Luffy (079) (Alternate Art)",
         "status": "owned",
-        "estimate": 25.19,
-        "net_if_sold": 21.45,
+        "estimate": 21.6,
+        "net_if_sold": 18.34,
         "liquid": false,
-        "source": "The Time of Battle \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
+        "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
         "note": "",
         "qty": 1,
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 33.36,
-        "tcgplayer_id": 696007,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/696007",
+        "estimate_manual": 52.1,
+        "tcgplayer_id": 707124,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/707124",
         "scenarios": []
       },
       {
@@ -41752,23 +42255,6 @@
         "estimate_manual": 20.32,
         "tcgplayer_id": 576191,
         "tcgplayer_url": "https://www.tcgplayer.com/product/576191",
-        "scenarios": []
-      },
-      {
-        "id": "op17-079-707124",
-        "name": "OP17-079 Monkey.D.Luffy (079) (Alternate Art)",
-        "status": "owned",
-        "estimate": 21.09,
-        "net_if_sold": 17.9,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 52.1,
-        "tcgplayer_id": 707124,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/707124",
         "scenarios": []
       },
       {
@@ -41826,8 +42312,8 @@
         "id": "50-62-44452",
         "name": "50/62 Kabuto",
         "status": "owned",
-        "estimate": 19.22,
-        "net_if_sold": 8.13,
+        "estimate": 19.17,
+        "net_if_sold": 8.12,
         "liquid": false,
         "source": "Fossil \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -41837,40 +42323,6 @@
         "estimate_manual": 15.2,
         "tcgplayer_id": 44452,
         "tcgplayer_url": "https://www.tcgplayer.com/product/44452",
-        "scenarios": []
-      },
-      {
-        "id": "026-132-86513",
-        "name": "026/132 Koga's Muk",
-        "status": "owned",
-        "estimate": 16.13,
-        "net_if_sold": 6.79,
-        "liquid": false,
-        "source": "Gym Challenge \u00b7 Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 16.48,
-        "tcgplayer_id": 86513,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/86513",
-        "scenarios": []
-      },
-      {
-        "id": "098-130-220665",
-        "name": "098/130 Shinx - 98/130 [Diamond & Pearl]",
-        "status": "owned",
-        "estimate": 15.81,
-        "net_if_sold": 6.66,
-        "liquid": false,
-        "source": "Burger King Promos \u00b7 Promo \u00b7 Reverse Holofoil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 16.51,
-        "tcgplayer_id": 220665,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/220665",
         "scenarios": []
       },
       {
@@ -41888,6 +42340,40 @@
         "estimate_manual": 17.52,
         "tcgplayer_id": 85298,
         "tcgplayer_url": "https://www.tcgplayer.com/product/85298",
+        "scenarios": []
+      },
+      {
+        "id": "098-130-220665",
+        "name": "098/130 Shinx - 98/130 [Diamond & Pearl]",
+        "status": "owned",
+        "estimate": 15.77,
+        "net_if_sold": 6.64,
+        "liquid": false,
+        "source": "Burger King Promos \u00b7 Promo \u00b7 Reverse Holofoil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 16.51,
+        "tcgplayer_id": 220665,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/220665",
+        "scenarios": []
+      },
+      {
+        "id": "026-132-86513",
+        "name": "026/132 Koga's Muk",
+        "status": "owned",
+        "estimate": 15.73,
+        "net_if_sold": 6.62,
+        "liquid": false,
+        "source": "Gym Challenge \u00b7 Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 16.48,
+        "tcgplayer_id": 86513,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/86513",
         "scenarios": []
       },
       {
@@ -41945,8 +42431,8 @@
         "id": "op17-058-707118",
         "name": "OP17-058 Kaido (058) (Alternate Art)",
         "status": "owned",
-        "estimate": 13.34,
-        "net_if_sold": 11.17,
+        "estimate": 13.24,
+        "net_if_sold": 11.09,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42027,11 +42513,28 @@
         "scenarios": []
       },
       {
+        "id": "100-102-716200",
+        "name": "100/102 Darkrai & Cresselia Legend (Bottom)",
+        "status": "owned",
+        "estimate": 11.13,
+        "net_if_sold": 9.26,
+        "liquid": false,
+        "source": "ME: 30th Celebration Classic Collection \u00b7 Classic Collection \u00b7 Holofoil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 27.55,
+        "tcgplayer_id": 716200,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/716200",
+        "scenarios": []
+      },
+      {
         "id": "don-card-world-united-zoro-712744",
         "name": "DON!! Card (World United) (Zoro)",
         "status": "owned",
-        "estimate": 11.03,
-        "net_if_sold": 9.17,
+        "estimate": 10.98,
+        "net_if_sold": 9.13,
         "liquid": false,
         "source": "One Piece Promotion Cards \u00b7 DON!! \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42081,8 +42584,8 @@
         "id": "don-card-world-united-luffy-712745",
         "name": "DON!! Card (World United) (Luffy)",
         "status": "owned",
-        "estimate": 10.54,
-        "net_if_sold": 8.74,
+        "estimate": 10.51,
+        "net_if_sold": 8.72,
         "liquid": false,
         "source": "One Piece Promotion Cards \u00b7 DON!! \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42132,8 +42635,8 @@
         "id": "op17-054-710539",
         "name": "OP17-054 Miss Buckingham Stussy (Alternate Art)",
         "status": "owned",
-        "estimate": 10.42,
-        "net_if_sold": 8.64,
+        "estimate": 10.37,
+        "net_if_sold": 8.6,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42143,23 +42646,6 @@
         "estimate_manual": 31.03,
         "tcgplayer_id": 710539,
         "tcgplayer_url": "https://www.tcgplayer.com/product/710539",
-        "scenarios": []
-      },
-      {
-        "id": "100-102-716200",
-        "name": "100/102 Darkrai & Cresselia Legend (Bottom)",
-        "status": "owned",
-        "estimate": 10.26,
-        "net_if_sold": 8.5,
-        "liquid": false,
-        "source": "ME: 30th Celebration Classic Collection \u00b7 Classic Collection \u00b7 Holofoil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 27.55,
-        "tcgplayer_id": 716200,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/716200",
         "scenarios": []
       },
       {
@@ -42197,23 +42683,6 @@
         "scenarios": []
       },
       {
-        "id": "101-165-84353",
-        "name": "101/165 Clefairy",
-        "status": "owned",
-        "estimate": 9.67,
-        "net_if_sold": 4.0,
-        "liquid": false,
-        "source": "Expedition \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 11.43,
-        "tcgplayer_id": 84353,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/84353",
-        "scenarios": []
-      },
-      {
         "id": "45-64-45148",
         "name": "45/64 Rhydon",
         "status": "owned",
@@ -42228,6 +42697,23 @@
         "estimate_manual": 10.96,
         "tcgplayer_id": 45148,
         "tcgplayer_url": "https://www.tcgplayer.com/product/45148",
+        "scenarios": []
+      },
+      {
+        "id": "101-165-84353",
+        "name": "101/165 Clefairy",
+        "status": "owned",
+        "estimate": 9.65,
+        "net_if_sold": 3.98,
+        "liquid": false,
+        "source": "Expedition \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 11.43,
+        "tcgplayer_id": 84353,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/84353",
         "scenarios": []
       },
       {
@@ -42268,8 +42754,8 @@
         "id": "op17-001-705924",
         "name": "OP17-001 Edward.Newgate (001) (Alternate Art)",
         "status": "owned",
-        "estimate": 7.83,
-        "net_if_sold": 6.39,
+        "estimate": 7.97,
+        "net_if_sold": 6.51,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42285,8 +42771,8 @@
         "id": "op17-080-711427",
         "name": "OP17-080 Usopp (Alternate Art)",
         "status": "owned",
-        "estimate": 6.96,
-        "net_if_sold": 5.64,
+        "estimate": 7.11,
+        "net_if_sold": 5.77,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42302,8 +42788,8 @@
         "id": "p-099-714352",
         "name": "P-099 Monkey.D.Luffy (4th Anniversary Treasure Campaign Pack)",
         "status": "owned",
-        "estimate": 6.86,
-        "net_if_sold": 5.55,
+        "estimate": 6.82,
+        "net_if_sold": 5.52,
         "liquid": false,
         "source": "One Piece Promotion Cards \u00b7 Promo \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42336,8 +42822,8 @@
         "id": "op17-063-712092",
         "name": "OP17-063 Kaido (063) (Alternate Art)",
         "status": "owned",
-        "estimate": 6.52,
-        "net_if_sold": 5.26,
+        "estimate": 6.58,
+        "net_if_sold": 5.31,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42350,28 +42836,11 @@
         "scenarios": []
       },
       {
-        "id": "op17-099-707139",
-        "name": "OP17-099 Charlotte Linlin (099) (Alternate Art)",
-        "status": "owned",
-        "estimate": 6.51,
-        "net_if_sold": 5.25,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 14.35,
-        "tcgplayer_id": 707139,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/707139",
-        "scenarios": []
-      },
-      {
         "id": "95-135-83854",
         "name": "95/135 Black Kyurem EX",
         "status": "owned",
-        "estimate": 6.29,
-        "net_if_sold": 2.53,
+        "estimate": 6.35,
+        "net_if_sold": 2.56,
         "liquid": false,
         "source": "Plasma Storm \u00b7 Ultra Rare \u00b7 Holofoil \u00b7 Near Mint",
         "note": "",
@@ -42384,11 +42853,28 @@
         "scenarios": []
       },
       {
+        "id": "op17-099-707139",
+        "name": "OP17-099 Charlotte Linlin (099) (Alternate Art)",
+        "status": "owned",
+        "estimate": 6.34,
+        "net_if_sold": 5.1,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Leader \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 14.35,
+        "tcgplayer_id": 707139,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/707139",
+        "scenarios": []
+      },
+      {
         "id": "098-132-88885",
         "name": "098/132 Sabrina's Porygon",
         "status": "owned",
-        "estimate": 6.23,
-        "net_if_sold": 2.5,
+        "estimate": 6.3,
+        "net_if_sold": 2.54,
         "liquid": false,
         "source": "Gym Challenge \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -42401,11 +42887,28 @@
         "scenarios": []
       },
       {
+        "id": "op16-063-696051",
+        "name": "OP16-063 Kuzan (Alternate Art)",
+        "status": "owned",
+        "estimate": 6.26,
+        "net_if_sold": 5.03,
+        "liquid": false,
+        "source": "The Time of Battle \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 2,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 8.06,
+        "tcgplayer_id": 696051,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/696051",
+        "scenarios": []
+      },
+      {
         "id": "47-64-45150",
         "name": "47/64 Tauros",
         "status": "owned",
-        "estimate": 6.11,
-        "net_if_sold": 2.45,
+        "estimate": 6.09,
+        "net_if_sold": 2.44,
         "liquid": false,
         "source": "Jungle \u00b7 Uncommon \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -42435,23 +42938,6 @@
         "scenarios": []
       },
       {
-        "id": "op16-063-696051",
-        "name": "OP16-063 Kuzan (Alternate Art)",
-        "status": "owned",
-        "estimate": 6.02,
-        "net_if_sold": 4.82,
-        "liquid": false,
-        "source": "The Time of Battle \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 2,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 8.06,
-        "tcgplayer_id": 696051,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/696051",
-        "scenarios": []
-      },
-      {
         "id": "119-165-87196",
         "name": "119/165 Mareep",
         "status": "owned",
@@ -42472,8 +42958,8 @@
         "id": "042-102-42385",
         "name": "042/102 Wartortle",
         "status": "owned",
-        "estimate": 5.59,
-        "net_if_sold": 2.23,
+        "estimate": 5.67,
+        "net_if_sold": 2.26,
         "liquid": false,
         "source": "Base Set \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -42506,8 +42992,8 @@
         "id": "56-64-45159",
         "name": "56/64 Meowth",
         "status": "owned",
-        "estimate": 5.3,
-        "net_if_sold": 2.1,
+        "estimate": 5.21,
+        "net_if_sold": 2.06,
         "liquid": false,
         "source": "Jungle \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -42534,23 +43020,6 @@
         "estimate_manual": 4.98,
         "tcgplayer_id": 86591,
         "tcgplayer_url": "https://www.tcgplayer.com/product/86591",
-        "scenarios": []
-      },
-      {
-        "id": "p-110-712742",
-        "name": "P-110 Monkey.D.Luffy (4th Anniversary)",
-        "status": "owned",
-        "estimate": 4.84,
-        "net_if_sold": 3.8,
-        "liquid": false,
-        "source": "One Piece Promotion Cards \u00b7 Promo \u00b7 Normal \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 12.58,
-        "tcgplayer_id": 712742,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/712742",
         "scenarios": []
       },
       {
@@ -42605,6 +43074,23 @@
         "scenarios": []
       },
       {
+        "id": "p-110-712742",
+        "name": "P-110 Monkey.D.Luffy (4th Anniversary)",
+        "status": "owned",
+        "estimate": 4.74,
+        "net_if_sold": 3.71,
+        "liquid": false,
+        "source": "One Piece Promotion Cards \u00b7 Promo \u00b7 Normal \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 12.58,
+        "tcgplayer_id": 712742,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/712742",
+        "scenarios": []
+      },
+      {
         "id": "034-132-83968",
         "name": "034/132 Brock's Graveler",
         "status": "owned",
@@ -42639,28 +43125,11 @@
         "scenarios": []
       },
       {
-        "id": "op17-027-712085",
-        "name": "OP17-027 Benn.Beckman (Alternate Art)",
-        "status": "owned",
-        "estimate": 4.5,
-        "net_if_sold": 3.5,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 19.6,
-        "tcgplayer_id": 712085,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/712085",
-        "scenarios": []
-      },
-      {
         "id": "op17-031-711423",
         "name": "OP17-031 Yasopp (Alternate Art)",
         "status": "owned",
-        "estimate": 4.36,
-        "net_if_sold": 3.38,
+        "estimate": 4.48,
+        "net_if_sold": 3.49,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42670,6 +43139,23 @@
         "estimate_manual": 13.86,
         "tcgplayer_id": 711423,
         "tcgplayer_url": "https://www.tcgplayer.com/product/711423",
+        "scenarios": []
+      },
+      {
+        "id": "op17-027-712085",
+        "name": "OP17-027 Benn.Beckman (Alternate Art)",
+        "status": "owned",
+        "estimate": 4.43,
+        "net_if_sold": 3.44,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 19.6,
+        "tcgplayer_id": 712085,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/712085",
         "scenarios": []
       },
       {
@@ -42693,8 +43179,8 @@
         "id": "98-123-88220",
         "name": "98/123 Pokemon Communication",
         "status": "owned",
-        "estimate": 3.39,
-        "net_if_sold": 1.27,
+        "estimate": 3.34,
+        "net_if_sold": 1.25,
         "liquid": false,
         "source": "HeartGold SoulSilver \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -42710,8 +43196,8 @@
         "id": "op17-112-711325",
         "name": "OP17-112 Charlotte Linlin (112)",
         "status": "owned",
-        "estimate": 3.1,
-        "net_if_sold": 2.29,
+        "estimate": 3.04,
+        "net_if_sold": 2.24,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42721,23 +43207,6 @@
         "estimate_manual": 7.98,
         "tcgplayer_id": 711325,
         "tcgplayer_url": "https://www.tcgplayer.com/product/711325",
-        "scenarios": []
-      },
-      {
-        "id": "op17-022-707120",
-        "name": "OP17-022 Shanks (022)",
-        "status": "owned",
-        "estimate": 3.05,
-        "net_if_sold": 2.25,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 3.81,
-        "tcgplayer_id": 707120,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/707120",
         "scenarios": []
       },
       {
@@ -42772,6 +43241,23 @@
         "estimate_manual": 2.83,
         "tcgplayer_id": 86603,
         "tcgplayer_url": "https://www.tcgplayer.com/product/86603",
+        "scenarios": []
+      },
+      {
+        "id": "op17-022-707120",
+        "name": "OP17-022 Shanks (022)",
+        "status": "owned",
+        "estimate": 2.97,
+        "net_if_sold": 2.18,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 3.81,
+        "tcgplayer_id": 707120,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/707120",
         "scenarios": []
       },
       {
@@ -42860,45 +43346,11 @@
         "scenarios": []
       },
       {
-        "id": "61-64-45164",
-        "name": "61/64 Rhyhorn",
-        "status": "owned",
-        "estimate": 2.58,
-        "net_if_sold": 0.92,
-        "liquid": false,
-        "source": "Jungle \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 2.68,
-        "tcgplayer_id": 45164,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/45164",
-        "scenarios": []
-      },
-      {
-        "id": "037-102-42379",
-        "name": "037/102 Nidorino",
-        "status": "owned",
-        "estimate": 2.53,
-        "net_if_sold": 0.9,
-        "liquid": false,
-        "source": "Base Set \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 3.06,
-        "tcgplayer_id": 42379,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/42379",
-        "scenarios": []
-      },
-      {
         "id": "p-100-714353",
         "name": "P-100 Marshall.D.Teach (4th Anniversary Treasure Campaign Pack)",
         "status": "owned",
-        "estimate": 2.5,
-        "net_if_sold": 1.77,
+        "estimate": 2.57,
+        "net_if_sold": 1.83,
         "liquid": false,
         "source": "One Piece Promotion Cards \u00b7 Promo \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42911,11 +43363,62 @@
         "scenarios": []
       },
       {
+        "id": "037-102-42379",
+        "name": "037/102 Nidorino",
+        "status": "owned",
+        "estimate": 2.56,
+        "net_if_sold": 0.91,
+        "liquid": false,
+        "source": "Base Set \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 3.06,
+        "tcgplayer_id": 42379,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/42379",
+        "scenarios": []
+      },
+      {
+        "id": "61-64-45164",
+        "name": "61/64 Rhyhorn",
+        "status": "owned",
+        "estimate": 2.54,
+        "net_if_sold": 0.9,
+        "liquid": false,
+        "source": "Jungle \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 2.68,
+        "tcgplayer_id": 45164,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/45164",
+        "scenarios": []
+      },
+      {
+        "id": "mamo-en007-714713",
+        "name": "MAMO-EN007 Stardust Dragon - Victim Sanctuary",
+        "status": "owned",
+        "estimate": 2.42,
+        "net_if_sold": 1.7,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 2,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 2.0,
+        "tcgplayer_id": 714713,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714713",
+        "scenarios": []
+      },
+      {
         "id": "op17-005-711499",
         "name": "OP17-005 Edward.Newgate (005)",
         "status": "owned",
-        "estimate": 2.32,
-        "net_if_sold": 1.61,
+        "estimate": 2.36,
+        "net_if_sold": 1.65,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -42945,23 +43448,6 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en007-714713",
-        "name": "MAMO-EN007 Stardust Dragon - Victim Sanctuary",
-        "status": "owned",
-        "estimate": 2.24,
-        "net_if_sold": 1.54,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 2,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 2.0,
-        "tcgplayer_id": 714713,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714713",
-        "scenarios": []
-      },
-      {
         "id": "82-116-84904",
         "name": "82/116 Dragonair",
         "status": "owned",
@@ -42982,8 +43468,8 @@
         "id": "57-64-45160",
         "name": "57/64 Nidoran F",
         "status": "owned",
-        "estimate": 2.1,
-        "net_if_sold": 0.71,
+        "estimate": 2.02,
+        "net_if_sold": 0.68,
         "liquid": false,
         "source": "Jungle \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -42993,40 +43479,6 @@
         "estimate_manual": 2.31,
         "tcgplayer_id": 45160,
         "tcgplayer_url": "https://www.tcgplayer.com/product/45160",
-        "scenarios": []
-      },
-      {
-        "id": "op17-093-710861",
-        "name": "OP17-093 Monkey.D.Luffy (093)",
-        "status": "owned",
-        "estimate": 1.96,
-        "net_if_sold": 1.3,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 2,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 6.5,
-        "tcgplayer_id": 710861,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/710861",
-        "scenarios": []
-      },
-      {
-        "id": "mamo-en004-714707",
-        "name": "MAMO-EN004 Favorite HERO Shining Flare Wingman",
-        "status": "owned",
-        "estimate": 1.92,
-        "net_if_sold": 1.27,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 1.11,
-        "tcgplayer_id": 714707,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714707",
         "scenarios": []
       },
       {
@@ -43047,11 +43499,45 @@
         "scenarios": []
       },
       {
+        "id": "mamo-en004-714707",
+        "name": "MAMO-EN004 Favorite HERO Shining Flare Wingman",
+        "status": "owned",
+        "estimate": 1.85,
+        "net_if_sold": 1.2,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 1.11,
+        "tcgplayer_id": 714707,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714707",
+        "scenarios": []
+      },
+      {
+        "id": "op17-093-710861",
+        "name": "OP17-093 Monkey.D.Luffy (093)",
+        "status": "owned",
+        "estimate": 1.76,
+        "net_if_sold": 1.13,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 2,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 6.5,
+        "tcgplayer_id": 710861,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/710861",
+        "scenarios": []
+      },
+      {
         "id": "51-82-84649",
         "name": "51/82 Dark Raticate",
         "status": "owned",
-        "estimate": 1.77,
-        "net_if_sold": 0.57,
+        "estimate": 1.73,
+        "net_if_sold": 0.55,
         "liquid": false,
         "source": "Team Rocket \u00b7 Common \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -43098,20 +43584,20 @@
         "scenarios": []
       },
       {
-        "id": "op17-046-710541",
-        "name": "OP17-046 Gloriosa",
+        "id": "135-128-716223",
+        "name": "135/128 Morpeko - 135/128",
         "status": "owned",
-        "estimate": 1.61,
-        "net_if_sold": 1.0,
+        "estimate": 1.62,
+        "net_if_sold": 1.01,
         "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "source": "ME: 30th Celebration \u00b7 Illustration Rare \u00b7 Holofoil \u00b7 Near Mint",
         "note": "",
         "qty": 1,
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 2.6,
-        "tcgplayer_id": 710541,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/710541",
+        "estimate_manual": 9.04,
+        "tcgplayer_id": 716223,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/716223",
         "scenarios": []
       },
       {
@@ -43132,11 +43618,28 @@
         "scenarios": []
       },
       {
+        "id": "op17-046-710541",
+        "name": "OP17-046 Gloriosa",
+        "status": "owned",
+        "estimate": 1.54,
+        "net_if_sold": 0.94,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 2.6,
+        "tcgplayer_id": 710541,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/710541",
+        "scenarios": []
+      },
+      {
         "id": "mamo-en028-714636",
         "name": "MAMO-EN028 W:P Fancy Ball (Secret Rare)",
         "status": "owned",
-        "estimate": 1.53,
-        "net_if_sold": 0.93,
+        "estimate": 1.43,
+        "net_if_sold": 0.84,
         "liquid": false,
         "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -43152,8 +43655,8 @@
         "id": "op17-048-710542",
         "name": "OP17-048 Shiki (048)",
         "status": "owned",
-        "estimate": 1.53,
-        "net_if_sold": 0.93,
+        "estimate": 1.41,
+        "net_if_sold": 0.82,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -43166,28 +43669,11 @@
         "scenarios": []
       },
       {
-        "id": "135-128-716223",
-        "name": "135/128 Morpeko - 135/128",
-        "status": "owned",
-        "estimate": 1.49,
-        "net_if_sold": 0.89,
-        "liquid": false,
-        "source": "ME: 30th Celebration \u00b7 Illustration Rare \u00b7 Holofoil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 9.04,
-        "tcgplayer_id": 716223,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/716223",
-        "scenarios": []
-      },
-      {
         "id": "op17-107-712655",
         "name": "OP17-107 Charlotte Daifuku (Pandaman Art)",
         "status": "owned",
-        "estimate": 1.38,
-        "net_if_sold": 0.8,
+        "estimate": 1.36,
+        "net_if_sold": 0.78,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -43197,6 +43683,23 @@
         "estimate_manual": 4.65,
         "tcgplayer_id": 712655,
         "tcgplayer_url": "https://www.tcgplayer.com/product/712655",
+        "scenarios": []
+      },
+      {
+        "id": "op17-080-711426",
+        "name": "OP17-080 Usopp",
+        "status": "owned",
+        "estimate": 1.35,
+        "net_if_sold": 0.77,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 3,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 5.76,
+        "tcgplayer_id": 711426,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/711426",
         "scenarios": []
       },
       {
@@ -43217,45 +43720,11 @@
         "scenarios": []
       },
       {
-        "id": "op17-080-711426",
-        "name": "OP17-080 Usopp",
-        "status": "owned",
-        "estimate": 1.23,
-        "net_if_sold": 0.67,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 3,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 5.76,
-        "tcgplayer_id": 711426,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/711426",
-        "scenarios": []
-      },
-      {
-        "id": "mamo-en093-714811",
-        "name": "MAMO-EN093 Delinquent Duo",
-        "status": "owned",
-        "estimate": 1.17,
-        "net_if_sold": 0.61,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.92,
-        "tcgplayer_id": 714811,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714811",
-        "scenarios": []
-      },
-      {
         "id": "048-102-42391",
         "name": "048/102 Doduo",
         "status": "owned",
-        "estimate": 1.15,
-        "net_if_sold": 0.3,
+        "estimate": 1.14,
+        "net_if_sold": 0.29,
         "liquid": false,
         "source": "Base Set \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -43268,28 +43737,28 @@
         "scenarios": []
       },
       {
-        "id": "137-128-716224",
-        "name": "137/128 Chandelure - 137/128",
+        "id": "mamo-en093-714811",
+        "name": "MAMO-EN093 Delinquent Duo",
         "status": "owned",
-        "estimate": 1.1,
-        "net_if_sold": 0.55,
+        "estimate": 1.11,
+        "net_if_sold": 0.56,
         "liquid": false,
-        "source": "ME: 30th Celebration \u00b7 Illustration Rare \u00b7 Holofoil \u00b7 Near Mint",
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
         "qty": 1,
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 4.63,
-        "tcgplayer_id": 716224,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/716224",
+        "estimate_manual": 0.92,
+        "tcgplayer_id": 714811,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714811",
         "scenarios": []
       },
       {
         "id": "op17-006-712593",
         "name": "OP17-006 Kingdew (Pandaman Art)",
         "status": "owned",
-        "estimate": 1.09,
-        "net_if_sold": 0.55,
+        "estimate": 1.08,
+        "net_if_sold": 0.54,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -43299,6 +43768,23 @@
         "estimate_manual": 2.14,
         "tcgplayer_id": 712593,
         "tcgplayer_url": "https://www.tcgplayer.com/product/712593",
+        "scenarios": []
+      },
+      {
+        "id": "137-128-716224",
+        "name": "137/128 Chandelure - 137/128",
+        "status": "owned",
+        "estimate": 1.06,
+        "net_if_sold": 0.52,
+        "liquid": false,
+        "source": "ME: 30th Celebration \u00b7 Illustration Rare \u00b7 Holofoil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 4.63,
+        "tcgplayer_id": 716224,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/716224",
         "scenarios": []
       },
       {
@@ -43339,8 +43825,8 @@
         "id": "mamo-en028-714746",
         "name": "MAMO-EN028 W:P Fancy Ball",
         "status": "owned",
-        "estimate": 0.96,
-        "net_if_sold": 0.43,
+        "estimate": 0.94,
+        "net_if_sold": 0.42,
         "liquid": false,
         "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
@@ -43350,6 +43836,23 @@
         "estimate_manual": 0.83,
         "tcgplayer_id": 714746,
         "tcgplayer_url": "https://www.tcgplayer.com/product/714746",
+        "scenarios": []
+      },
+      {
+        "id": "068-102-42413",
+        "name": "068/102 Vulpix",
+        "status": "owned",
+        "estimate": 0.84,
+        "net_if_sold": 0.17,
+        "liquid": false,
+        "source": "Base Set \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 0.5,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.85,
+        "tcgplayer_id": 42413,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/42413",
         "scenarios": []
       },
       {
@@ -43370,40 +43873,6 @@
         "scenarios": []
       },
       {
-        "id": "068-102-42413",
-        "name": "068/102 Vulpix",
-        "status": "owned",
-        "estimate": 0.82,
-        "net_if_sold": 0.15,
-        "liquid": false,
-        "source": "Base Set \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.85,
-        "tcgplayer_id": 42413,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/42413",
-        "scenarios": []
-      },
-      {
-        "id": "eb04-030-714349",
-        "name": "EB04-030 Kaido (4th Anniversary Treasure Campaign Pack)",
-        "status": "owned",
-        "estimate": 0.81,
-        "net_if_sold": 0.3,
-        "liquid": false,
-        "source": "One Piece Promotion Cards \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 1.27,
-        "tcgplayer_id": 714349,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714349",
-        "scenarios": []
-      },
-      {
         "id": "mamo-en122-714650",
         "name": "MAMO-EN122 Nightmare-Eyes Restrict",
         "status": "owned",
@@ -43418,6 +43887,23 @@
         "estimate_manual": 0.97,
         "tcgplayer_id": 714650,
         "tcgplayer_url": "https://www.tcgplayer.com/product/714650",
+        "scenarios": []
+      },
+      {
+        "id": "eb04-030-714349",
+        "name": "EB04-030 Kaido (4th Anniversary Treasure Campaign Pack)",
+        "status": "owned",
+        "estimate": 0.79,
+        "net_if_sold": 0.29,
+        "liquid": false,
+        "source": "One Piece Promotion Cards \u00b7 Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 1.27,
+        "tcgplayer_id": 714349,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714349",
         "scenarios": []
       },
       {
@@ -43438,6 +43924,23 @@
         "scenarios": []
       },
       {
+        "id": "op17-063-710578",
+        "name": "OP17-063 Kaido (063)",
+        "status": "owned",
+        "estimate": 0.68,
+        "net_if_sold": 0.19,
+        "liquid": false,
+        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 2,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.8,
+        "tcgplayer_id": 710578,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/710578",
+        "scenarios": []
+      },
+      {
         "id": "op14-027-714351",
         "name": "OP14-027 Shanks (4th Anniversary Treasure Campaign Pack)",
         "status": "owned",
@@ -43455,23 +43958,6 @@
         "scenarios": []
       },
       {
-        "id": "op17-063-710578",
-        "name": "OP17-063 Kaido (063)",
-        "status": "owned",
-        "estimate": 0.66,
-        "net_if_sold": 0.17,
-        "liquid": false,
-        "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 2,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.8,
-        "tcgplayer_id": 710578,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/710578",
-        "scenarios": []
-      },
-      {
         "id": "090-130-42541",
         "name": "090/130 Rhyhorn",
         "status": "owned",
@@ -43486,6 +43972,23 @@
         "estimate_manual": 0.86,
         "tcgplayer_id": 42541,
         "tcgplayer_url": "https://www.tcgplayer.com/product/42541",
+        "scenarios": []
+      },
+      {
+        "id": "064-128-716463",
+        "name": "064/128 Mewtwo ex - 064/128",
+        "status": "owned",
+        "estimate": 0.64,
+        "net_if_sold": 0.16,
+        "liquid": false,
+        "source": "ME: 30th Celebration \u00b7 Double Rare \u00b7 Holofoil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.96,
+        "tcgplayer_id": 716463,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/716463",
         "scenarios": []
       },
       {
@@ -43520,23 +44023,6 @@
         "estimate_manual": 0.25,
         "tcgplayer_id": 480873,
         "tcgplayer_url": "https://www.tcgplayer.com/product/480873",
-        "scenarios": []
-      },
-      {
-        "id": "064-128-716463",
-        "name": "064/128 Mewtwo ex - 064/128",
-        "status": "owned",
-        "estimate": 0.61,
-        "net_if_sold": 0.13,
-        "liquid": false,
-        "source": "ME: 30th Celebration \u00b7 Double Rare \u00b7 Holofoil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.96,
-        "tcgplayer_id": 716463,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/716463",
         "scenarios": []
       },
       {
@@ -43594,8 +44080,8 @@
         "id": "109-128-716502",
         "name": "109/128 Salamence ex - 109/128",
         "status": "owned",
-        "estimate": 0.45,
-        "net_if_sold": -0.01,
+        "estimate": 0.42,
+        "net_if_sold": -0.04,
         "liquid": false,
         "source": "ME: 30th Celebration \u00b7 Double Rare \u00b7 Holofoil \u00b7 Near Mint",
         "note": "",
@@ -43611,8 +44097,8 @@
         "id": "op17-062-707133",
         "name": "OP17-062 Kaido (062)",
         "status": "owned",
-        "estimate": 0.43,
-        "net_if_sold": -0.03,
+        "estimate": 0.4,
+        "net_if_sold": -0.05,
         "liquid": false,
         "source": "The World's Strongest Warriors \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
         "note": "",
@@ -43622,6 +44108,23 @@
         "estimate_manual": 0.86,
         "tcgplayer_id": 707133,
         "tcgplayer_url": "https://www.tcgplayer.com/product/707133",
+        "scenarios": []
+      },
+      {
+        "id": "op16-003-693824",
+        "name": "OP16-003 Edward.Newgate",
+        "status": "owned",
+        "estimate": 0.39,
+        "net_if_sold": -0.06,
+        "liquid": false,
+        "source": "The Time of Battle \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 1.95,
+        "tcgplayer_id": 693824,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/693824",
         "scenarios": []
       },
       {
@@ -43642,6 +44145,23 @@
         "scenarios": []
       },
       {
+        "id": "mamo-en035-714753",
+        "name": "MAMO-EN035 Divine Arsenal AA-ZEUS - Sky Thunder",
+        "status": "owned",
+        "estimate": 0.37,
+        "net_if_sold": -0.08,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.4,
+        "tcgplayer_id": 714753,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714753",
+        "scenarios": []
+      },
+      {
         "id": "mamo-en099-714817",
         "name": "MAMO-EN099 Sinful Spoils of the White Forest",
         "status": "owned",
@@ -43659,45 +44179,11 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en035-714753",
-        "name": "MAMO-EN035 Divine Arsenal AA-ZEUS - Sky Thunder",
-        "status": "owned",
-        "estimate": 0.36,
-        "net_if_sold": -0.09,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.4,
-        "tcgplayer_id": 714753,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714753",
-        "scenarios": []
-      },
-      {
-        "id": "op16-003-693824",
-        "name": "OP16-003 Edward.Newgate",
-        "status": "owned",
-        "estimate": 0.36,
-        "net_if_sold": -0.09,
-        "liquid": false,
-        "source": "The Time of Battle \u00b7 Super Rare \u00b7 Foil \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 1.95,
-        "tcgplayer_id": 693824,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/693824",
-        "scenarios": []
-      },
-      {
         "id": "090-102-42434",
         "name": "090/102 Super Potion",
         "status": "owned",
-        "estimate": 0.34,
-        "net_if_sold": -0.06,
+        "estimate": 0.35,
+        "net_if_sold": -0.05,
         "liquid": false,
         "source": "Base Set \u00b7 Uncommon \u00b7 Normal \u00b7 Near Mint",
         "note": "",
@@ -43730,7 +44216,7 @@
         "id": "mamo-en039-714647",
         "name": "MAMO-EN039 Sky Striker Mobilize - Engage! (Secret Rare)",
         "status": "owned",
-        "estimate": 0.33,
+        "estimate": 0.34,
         "net_if_sold": -0.11,
         "liquid": false,
         "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
@@ -43744,20 +44230,20 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en052-714770",
-        "name": "MAMO-EN052 Elzette of the White Forest",
+        "id": "17-108-124030",
+        "name": "17/108 Growlithe",
         "status": "owned",
         "estimate": 0.32,
-        "net_if_sold": -0.12,
+        "net_if_sold": -0.06,
         "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "source": "XY - Evolutions \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
         "note": "",
         "qty": 1,
-        "owned_share": 1.0,
+        "owned_share": 0.5,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 0.28,
-        "tcgplayer_id": 714770,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714770",
+        "estimate_manual": 0.26,
+        "tcgplayer_id": 124030,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/124030",
         "scenarios": []
       },
       {
@@ -43795,23 +44281,6 @@
         "scenarios": []
       },
       {
-        "id": "17-108-124030",
-        "name": "17/108 Growlithe",
-        "status": "owned",
-        "estimate": 0.31,
-        "net_if_sold": -0.07,
-        "liquid": false,
-        "source": "XY - Evolutions \u00b7 Common \u00b7 Normal \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 0.5,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.26,
-        "tcgplayer_id": 124030,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/124030",
-        "scenarios": []
-      },
-      {
         "id": "mamo-en046-714764",
         "name": "MAMO-EN046 Thunder King, the Lightningstrike Kaiju",
         "status": "owned",
@@ -43829,11 +44298,28 @@
         "scenarios": []
       },
       {
+        "id": "mamo-en052-714770",
+        "name": "MAMO-EN052 Elzette of the White Forest",
+        "status": "owned",
+        "estimate": 0.31,
+        "net_if_sold": -0.13,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.28,
+        "tcgplayer_id": 714770,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714770",
+        "scenarios": []
+      },
+      {
         "id": "065-128-716464",
         "name": "065/128 Mew",
         "status": "owned",
-        "estimate": 0.28,
-        "net_if_sold": -0.16,
+        "estimate": 0.3,
+        "net_if_sold": -0.14,
         "liquid": false,
         "source": "ME: 30th Celebration \u00b7 Rare \u00b7 Holofoil \u00b7 Near Mint",
         "note": "",
@@ -43843,6 +44329,23 @@
         "estimate_manual": 1.0,
         "tcgplayer_id": 716464,
         "tcgplayer_url": "https://www.tcgplayer.com/product/716464",
+        "scenarios": []
+      },
+      {
+        "id": "mamo-en022-714630",
+        "name": "MAMO-EN022 Orichalcos Sword of Sealing (Secret Rare)",
+        "status": "owned",
+        "estimate": 0.28,
+        "net_if_sold": -0.16,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.25,
+        "tcgplayer_id": 714630,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714630",
         "scenarios": []
       },
       {
@@ -43863,20 +44366,20 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en022-714630",
-        "name": "MAMO-EN022 Orichalcos Sword of Sealing (Secret Rare)",
+        "id": "mamo-en102-714820",
+        "name": "MAMO-EN102 Radiant Typhoon Manifestation",
         "status": "owned",
         "estimate": 0.27,
         "net_if_sold": -0.17,
         "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
         "qty": 1,
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 0.25,
-        "tcgplayer_id": 714630,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714630",
+        "estimate_manual": 0.21,
+        "tcgplayer_id": 714820,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714820",
         "scenarios": []
       },
       {
@@ -43897,20 +44400,20 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en077-714795",
-        "name": "MAMO-EN077 Saint Azamina",
+        "id": "mamo-en125-714653",
+        "name": "MAMO-EN125 Wind Unicorn Parallel, the Dracoslayer",
         "status": "owned",
         "estimate": 0.26,
         "net_if_sold": -0.17,
         "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
         "qty": 1,
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
-        "estimate_manual": 0.21,
-        "tcgplayer_id": 714795,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714795",
+        "estimate_manual": 0.24,
+        "tcgplayer_id": 714653,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714653",
         "scenarios": []
       },
       {
@@ -43931,23 +44434,6 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en125-714653",
-        "name": "MAMO-EN125 Wind Unicorn Parallel, the Dracoslayer",
-        "status": "owned",
-        "estimate": 0.25,
-        "net_if_sold": -0.18,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Secret Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.24,
-        "tcgplayer_id": 714653,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714653",
-        "scenarios": []
-      },
-      {
         "id": "mamo-en094-714812",
         "name": "MAMO-EN094 Neos Fusion",
         "status": "owned",
@@ -43965,8 +44451,8 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en102-714820",
-        "name": "MAMO-EN102 Radiant Typhoon Manifestation",
+        "id": "mamo-en077-714795",
+        "name": "MAMO-EN077 Saint Azamina",
         "status": "owned",
         "estimate": 0.24,
         "net_if_sold": -0.19,
@@ -43977,8 +44463,8 @@
         "owned_share": 1.0,
         "estimate_source": "tcgplayer",
         "estimate_manual": 0.21,
-        "tcgplayer_id": 714820,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714820",
+        "tcgplayer_id": 714795,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714795",
         "scenarios": []
       },
       {
@@ -43996,6 +44482,23 @@
         "estimate_manual": 0.28,
         "tcgplayer_id": 85834,
         "tcgplayer_url": "https://www.tcgplayer.com/product/85834",
+        "scenarios": []
+      },
+      {
+        "id": "mamo-en022-714740",
+        "name": "MAMO-EN022 Orichalcos Sword of Sealing",
+        "status": "owned",
+        "estimate": 0.2,
+        "net_if_sold": -0.23,
+        "liquid": false,
+        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
+        "note": "",
+        "qty": 1,
+        "owned_share": 1.0,
+        "estimate_source": "tcgplayer",
+        "estimate_manual": 0.25,
+        "tcgplayer_id": 714740,
+        "tcgplayer_url": "https://www.tcgplayer.com/product/714740",
         "scenarios": []
       },
       {
@@ -44019,7 +44522,7 @@
         "id": "056-128-716456",
         "name": "056/128 Zekrom",
         "status": "owned",
-        "estimate": 0.18,
+        "estimate": 0.19,
         "net_if_sold": -0.24,
         "liquid": false,
         "source": "ME: 30th Celebration \u00b7 Rare \u00b7 Holofoil \u00b7 Near Mint",
@@ -44033,28 +44536,11 @@
         "scenarios": []
       },
       {
-        "id": "mamo-en022-714740",
-        "name": "MAMO-EN022 Orichalcos Sword of Sealing",
-        "status": "owned",
-        "estimate": 0.18,
-        "net_if_sold": -0.24,
-        "liquid": false,
-        "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
-        "note": "",
-        "qty": 1,
-        "owned_share": 1.0,
-        "estimate_source": "tcgplayer",
-        "estimate_manual": 0.25,
-        "tcgplayer_id": 714740,
-        "tcgplayer_url": "https://www.tcgplayer.com/product/714740",
-        "scenarios": []
-      },
-      {
         "id": "mamo-en021-714739",
         "name": "MAMO-EN021 Underworld Circle",
         "status": "owned",
-        "estimate": 0.16,
-        "net_if_sold": -0.26,
+        "estimate": 0.17,
+        "net_if_sold": -0.25,
         "liquid": false,
         "source": "Magnificent Monsters \u00b7 Ultra Rare \u00b7 1st Edition \u00b7 Near Mint",
         "note": "",
