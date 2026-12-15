@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T10:10:07+00:00",
+  "updated_at": "2026-12-15T11:26:41+00:00",
   "source": "tcgplayer price points",
   "basis": "foil market price, or normal where the card has no foil printing",
-  "applied": 163,
-  "failed": 0,
+  "applied": 161,
+  "failed": 2,
   "rejected": [
     "OP17-119 Loki: $67.88 -> $12.46"
   ],
@@ -706,9 +706,9 @@
     },
     "137-128-716224": {
       "tcgplayer_id": 716224,
-      "price": 0.94,
+      "price": 0.93,
       "printing": "foil",
-      "foil_market": 0.94,
+      "foil_market": 0.93,
       "normal_market": null,
       "listed_median": 1.33,
       "url": "https://www.tcgplayer.com/product/716224",
@@ -716,7 +716,7 @@
       "name": "137/128 Chandelure - 137/128",
       "qty": 1,
       "previous_estimate": 4.63,
-      "value": 0.94,
+      "value": 0.93,
       "applied": true
     },
     "034-132-83968": {
@@ -856,18 +856,18 @@
     },
     "037-102-42379": {
       "tcgplayer_id": 42379,
-      "price": 2.8,
-      "printing": "normal",
+      "price": null,
+      "printing": "",
       "foil_market": null,
-      "normal_market": 2.8,
-      "listed_median": 2.0,
+      "normal_market": null,
+      "listed_median": null,
       "url": "https://www.tcgplayer.com/product/42379",
-      "error": "",
+      "error": "HTTP 502",
       "name": "037/102 Nidorino",
       "qty": 1,
       "previous_estimate": 3.06,
-      "value": 2.8,
-      "applied": true
+      "value": null,
+      "applied": false
     },
     "038-111-86603": {
       "tcgplayer_id": 86603,
@@ -1126,9 +1126,9 @@
     },
     "065-128-716464": {
       "tcgplayer_id": 716464,
-      "price": 0.26,
+      "price": 0.25,
       "printing": "foil",
-      "foil_market": 0.26,
+      "foil_market": 0.25,
       "normal_market": null,
       "listed_median": 0.35,
       "url": "https://www.tcgplayer.com/product/716464",
@@ -1136,7 +1136,7 @@
       "name": "065/128 Mew",
       "qty": 1,
       "previous_estimate": 1.0,
-      "value": 0.26,
+      "value": 0.25,
       "applied": true
     },
     "064-128-716463": {
@@ -1201,18 +1201,18 @@
     },
     "068-102-42413": {
       "tcgplayer_id": 42413,
-      "price": 0.91,
-      "printing": "normal",
+      "price": null,
+      "printing": "",
       "foil_market": null,
-      "normal_market": 0.91,
-      "listed_median": 0.7,
+      "normal_market": null,
+      "listed_median": null,
       "url": "https://www.tcgplayer.com/product/42413",
-      "error": "",
+      "error": "HTTP 504",
       "name": "068/102 Vulpix",
       "qty": 1,
       "previous_estimate": 0.85,
-      "value": 0.91,
-      "applied": true
+      "value": null,
+      "applied": false
     },
     "59-101-88456": {
       "tcgplayer_id": 88456,
@@ -1486,32 +1486,32 @@
     },
     "mamo-en007-714713": {
       "tcgplayer_id": 714713,
-      "price": 1.02,
+      "price": 1.04,
       "printing": "normal",
       "foil_market": null,
-      "normal_market": 1.02,
+      "normal_market": 1.04,
       "listed_median": 1.5,
       "url": "https://www.tcgplayer.com/product/714713",
       "error": "",
       "name": "MAMO-EN007 Stardust Dragon - Victim Sanctuary",
       "qty": 2,
       "previous_estimate": 2.0,
-      "value": 2.04,
+      "value": 2.08,
       "applied": true
     },
     "mamo-en028-714636": {
       "tcgplayer_id": 714636,
-      "price": 1.55,
+      "price": 1.63,
       "printing": "normal",
       "foil_market": null,
-      "normal_market": 1.55,
+      "normal_market": 1.63,
       "listed_median": 1.88,
       "url": "https://www.tcgplayer.com/product/714636",
       "error": "",
       "name": "MAMO-EN028 W:P Fancy Ball (Secret Rare)",
       "qty": 1,
       "previous_estimate": 1.52,
-      "value": 1.55,
+      "value": 1.63,
       "applied": true
     },
     "mamo-en004-714707": {
@@ -1546,17 +1546,17 @@
     },
     "mamo-en093-714811": {
       "tcgplayer_id": 714811,
-      "price": 0.98,
+      "price": 1.02,
       "printing": "normal",
       "foil_market": null,
-      "normal_market": 0.98,
+      "normal_market": 1.02,
       "listed_median": 1.25,
       "url": "https://www.tcgplayer.com/product/714811",
       "error": "",
       "name": "MAMO-EN093 Delinquent Duo",
       "qty": 1,
       "previous_estimate": 0.92,
-      "value": 0.98,
+      "value": 1.02,
       "applied": true
     },
     "mamo-en028-714746": {
@@ -2191,9 +2191,9 @@
     },
     "don-card-world-united-luffy-712745": {
       "tcgplayer_id": 712745,
-      "price": 10.45,
+      "price": 10.41,
       "printing": "foil",
-      "foil_market": 10.45,
+      "foil_market": 10.41,
       "normal_market": null,
       "listed_median": 13.28,
       "url": "https://www.tcgplayer.com/product/712745",
@@ -2201,7 +2201,7 @@
       "name": "DON!! Card (World United) (Luffy)",
       "qty": 1,
       "previous_estimate": 11.83,
-      "value": 10.45,
+      "value": 10.41,
       "applied": true
     },
     "don-card-world-united-zoro-712744": {
@@ -2251,9 +2251,9 @@
     },
     "op17-093-710861": {
       "tcgplayer_id": 710861,
-      "price": 0.9,
+      "price": 0.88,
       "printing": "foil",
-      "foil_market": 0.9,
+      "foil_market": 0.88,
       "normal_market": null,
       "listed_median": 1.87,
       "url": "https://www.tcgplayer.com/product/710861",
@@ -2261,7 +2261,7 @@
       "name": "OP17-093 Monkey.D.Luffy (093)",
       "qty": 2,
       "previous_estimate": 6.5,
-      "value": 1.8,
+      "value": 1.76,
       "applied": true
     },
     "op17-005-711499": {
@@ -2296,24 +2296,24 @@
     },
     "op17-107-712655": {
       "tcgplayer_id": 712655,
-      "price": 1.29,
+      "price": 1.27,
       "printing": "normal",
       "foil_market": 6.29,
-      "normal_market": 1.29,
+      "normal_market": 1.27,
       "listed_median": 1.73,
       "url": "https://www.tcgplayer.com/product/712655",
       "error": "",
       "name": "OP17-107 Charlotte Daifuku (Pandaman Art)",
       "qty": 1,
       "previous_estimate": 4.65,
-      "value": 1.29,
+      "value": 1.27,
       "applied": true
     },
     "op17-022-707120": {
       "tcgplayer_id": 707120,
-      "price": 2.54,
+      "price": 2.55,
       "printing": "foil",
-      "foil_market": 2.54,
+      "foil_market": 2.55,
       "normal_market": null,
       "listed_median": 3.95,
       "url": "https://www.tcgplayer.com/product/707120",
@@ -2321,7 +2321,7 @@
       "name": "OP17-022 Shanks (022)",
       "qty": 1,
       "previous_estimate": 3.81,
-      "value": 2.54,
+      "value": 2.55,
       "applied": true
     },
     "op17-048-710542": {
@@ -2341,9 +2341,9 @@
     },
     "op17-046-710541": {
       "tcgplayer_id": 710541,
-      "price": 1.2,
+      "price": 1.18,
       "printing": "foil",
-      "foil_market": 1.2,
+      "foil_market": 1.18,
       "normal_market": null,
       "listed_median": 1.95,
       "url": "https://www.tcgplayer.com/product/710541",
@@ -2351,7 +2351,7 @@
       "name": "OP17-046 Gloriosa",
       "qty": 1,
       "previous_estimate": 2.6,
-      "value": 1.2,
+      "value": 1.18,
       "applied": true
     },
     "op17-006-712593": {
